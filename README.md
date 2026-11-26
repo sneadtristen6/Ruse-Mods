@@ -8,6 +8,8 @@
 
 **Or download them here:** every mod has a **Download** link below (a `.rusemod` file: drop it on the Launcher's window to add it), and [all releases are here](https://github.com/sneadtristen6/Ruse-Mods/releases).
 
+Every mod on this list is kept as a copy on R.U.S.E. 2.0's own GitHub releases, with its maker's OK, so the Launcher can check and install it. If you think a mod here uses your work without permission, use GitHub's own copyright process or email sneadtristen6@gmail.com; we answer within 7 days.
+
 This list is live: the Launcher reads it from here, so a mod added here shows up without updating the Launcher.
 
 ### New release: R.U.S.E. Field Manual 1.1.0 — by nickgit
@@ -131,7 +133,7 @@ Music, texts and the intro.
 
 ### Cheats and test tools (optional)
 
-Never installed unless you pick them. Offline play only.
+Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build.
 
 | Mod | By | What it does | Get it |
 |---|---|---|---|
@@ -154,6 +156,6 @@ Never installed unless you pick them. Offline play only.
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 
-What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs and nothing that runs on your PC, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
+What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
 
 Experienced with GitHub? A pull request that adds your entry to `index.toml` works too; we run the same check on it before merging (`python tools/check_submission.py <your mod>`).

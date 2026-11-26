@@ -58,7 +58,7 @@ body:
         - Operations, missions or game modes
         - Sound, looks or text
         - AI
-        - Cheat or test tool (offline only; listed in its own group)
+        - Cheat or test tool (plays only with players who have the same build; listed in its own group)
         - Something else
     validations:
       required: true
@@ -136,9 +136,11 @@ body:
       options:
         - label: I've read the guidelines, and my mod keeps to them.
           required: true
-        - label: It has no programs and nothing that runs on the PC, and it doesn't change the game's install.
+        - label: It has no programs for Windows and nothing that runs on the PC outside the game. Any game data or scripts it changes are changed only in the player's own modded copy, never in the game's install.
           required: true
         - label: I made it, or I have permission for everything in it, and I've named everyone above.
+          required: true
+        - label: I agree that R.U.S.E. 2.0 keeps a copy of this mod's file on its own GitHub releases, so the Launcher can check and install it.
           required: true
         - label: What I wrote about what it changes and what its code does is complete and true.
           required: true

@@ -12,15 +12,18 @@ RUSE Mod Manager, or both.
 
 1. **Programs, or anything that runs on your PC.** No `.exe`, `.dll`, installers or scripts for Windows. RUSE Launcher
    refuses them anyway.
-2. **Changes to the game's install or its program.** A mod changes the game's data in a separate modded copy, and the
-   Steam game stays as it is. Nothing that patches R.U.S.E. itself.
+2. **Changes to the game's install or its program.** In some instances a mod changes the game's data or scripts, but
+   always in a separate modded copy of the player's own game; the Steam game stays as it is. No mod may patch the
+   game's program file itself: where a mod set needs one of our small game patches, the apps apply it to the modded
+   copy only.
 3. **Unexplained changes to the game's own scripts.** Some mods change one of the game's scripts (Formations, missions,
    game modes). That's allowed when the form says which scripts and what each change does, and we've read it before
    listing the mod. Its entry says it changes a script.
 4. **Anything that touches Steam accounts,** game ownership, achievements or leaderboards, or that tries to get around
    them.
-5. **Cheating against other players.** Cheats and test tools are fine for playing offline and testing. They go in
-   their own group, tagged as cheats, and are never installed unless a player picks them.
+5. **Cheating against other players.** Cheats and test tools are fine for playing offline and testing; in multiplayer
+   and co-op, a game built with them plays only with players who have the same build. They go in their own group,
+   tagged as cheats, and are never installed unless a player picks them.
 6. **Other people's work without permission.** Name everyone whose models, pictures, sounds, music, maps or code are in
    your mod, and only include what their licence or their OK allows.
 7. **Hateful content,** or anything meant to harass people, or that breaks the law.
@@ -39,6 +42,16 @@ RUSE Mod Manager, or both.
 
 We can take a mod off the list if it turns out to break these rules. If you think we got it wrong, say so on the
 issue.
+
+## Copies and copyright
+
+We keep a copy of each listed mod on R.U.S.E. 2.0's own GitHub releases, so the Launcher can check and install it.
+Each mod's maker is responsible for it and for having the right to share everything in it (rule 6). If you believe a
+mod on this list uses your work without permission, use GitHub's own copyright process, or email
+sneadtristen6@gmail.com with the subject "Rights holder". Tell us the mod's name; the work of yours it uses, and how we
+can see it's yours; how to reach you; and that you believe in good faith the use isn't allowed. We answer within 7
+days. While we check a complaint, the mod it's about comes off the list. A maker whose mods are taken down twice for
+copyright is taken off the list.
 
 ## Credit
 
