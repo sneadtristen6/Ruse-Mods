@@ -1,0 +1,95 @@
+<!-- This page is made by tools/make_page.py from index.toml, tools/page_layout.toml and tools/page_template.md.
+     Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
+
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: {{COUNT}} mods for RUSE Launcher">
+</p>
+
+<p align="center">
+  <a href="#how-to-install"><b>How to install</b></a> &nbsp;·&nbsp;
+  <a href="#try-these-first"><b>Try these first</b></a> &nbsp;·&nbsp;
+  <a href="#find-a-mod"><b>Find a mod</b></a> &nbsp;·&nbsp;
+  <a href="#whats-new"><b>What's new</b></a> &nbsp;·&nbsp;
+  <a href="#made-a-mod-add-it-here"><b>Add your mod</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sneadtristen6/Ruse-Mods/releases"><b>All downloads</b></a>
+</p>
+
+## How to install
+
+1. Open **RUSE Launcher** and go to **Supported mods**.
+2. Tick the mods you want and press **Install**. The Launcher checks every file before it adds it.
+3. Play. Cheats and test tools are never installed unless you pick them.
+
+Or press **Download** on any mod below and drop the `.rusemod` file on the Launcher's window.
+
+<details>
+<summary>How the mods on this list were checked</summary>
+
+The original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
+(1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
+Formations was built with no errors and played in skirmish here. M1 Abrams was built with no errors here, and its unit
+and model were played in skirmish (its test build).
+
+</details>
+
+## Try these first
+
+Not sure where to start? Try one of these. Click a card to download it.
+
+{{PICKS}}
+
+## Find a mod
+
+**{{COUNT}} mods in {{SECTIONS_COUNT}} sections.** Click a section to jump to it.
+
+{{NAV}}
+
+## What's new
+
+{{NEW}}
+
+{{SECTIONS}}
+
+## Made a mod? Add it here
+
+1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod. Up to 25 MB, drag the `.zip` into the form. Bigger than that, see [Sending a mod bigger than 25 MB](#sending-a-mod-bigger-than-25-mb) below. (Made with RUSE Mod Manager? Open the form yourself and attach your `.rmod` in a `.zip`.)
+2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
+3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
+
+What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
+
+### Sending a mod bigger than 25 MB
+
+GitHub takes files up to 25 MB in the form. A bigger one shows "Failed to upload", and nothing reaches us. For a bigger
+mod, put the file on a release of your own on GitHub (free, all in the browser):
+
+1. Make a public repository: open [github.com/new](https://github.com/new), give it any name (for example
+   `my-ruse-mods`), choose **Public**, tick **Add a README file**, and press **Create repository**.
+2. On it, open **Releases**, then **Create a new release** (or go to `github.com/<you>/<repository>/releases/new`).
+   Under **Choose a tag**, type the version, for example `v0.1.0`, and pick **Create new tag**. Give it your mod's
+   name as the title.
+3. Drag your mod's `.zip` into the box at the bottom (**Attach binaries**), wait until it has uploaded, and press
+   **Publish release**.
+4. Under **Assets**, right-click the `.zip` and copy its link. It looks like
+   `https://github.com/<you>/<repository>/releases/download/v0.1.0/<your mod>.zip`.
+5. Paste that link under **The mod file** in the [Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)
+   form. Already sent the form? Edit your issue (the **...** menu on it, then **Edit**) and paste the link there:
+   the automatic check reads it when the issue is edited. It doesn't read links in comments.
+
+There's no size limit on a mod's file. The check reads only links to files on GitHub (a release, or a file attached
+here). Keep your release up until your mod is on the list. After that, we keep our own copy on the list's releases,
+with your name as its author.
+
+Experienced with GitHub? A pull request that adds your entry to `index.toml` works too; we run the same check on it before merging (`python tools/check_submission.py <your mod>`).
+
+## Copies and copyright
+
+Every mod on this list is kept as a copy on R.U.S.E. 2.0's own GitHub releases, with its maker's OK, so the Launcher
+can check and install it. If you think a mod here uses your work without permission, use GitHub's own copyright
+process or email sneadtristen6@gmail.com; we answer within 7 days.
+
+This list is live: the Launcher reads it from here, so a mod added here shows up without updating the Launcher.
+
+**Credits for models in these mods:** the R.U.S.E. Field Manual's KV-2 is "KV-2" by mamont nikita
+(downloadfree3d.com), as nickgit credits it. The M1 Abrams is "Tank Abrams" by ags, from
+[downloadfree3d.com](https://downloadfree3d.com/3d-models/vehicles/tank/tank-abrams/).

@@ -1,0 +1,238 @@
+# How the mod list's page (README.md) is laid out. tools/make_page.py reads this with index.toml and writes the
+# README and the pictures in assets/. Every mod in index.toml must be in exactly one section, with a hook: the test
+# (tools/test_make_page.py) says which one is missing. To add a mod: put its id in a section and write its hook.
+
+# The picks shown big at the top: (id, why it's a good first try). At most 6.
+picks = [
+  ["r-u-s-e-field-manual-v1", "23 new units, one download"],
+  ["zombie-mode-v3", "A whole new way to play"],
+  ["ruse-pinnacle-map-pack-v1", "A pack of overhauled maps"],
+  ["navy-mod", "Battleships in skirmish"],
+  ["operation-fortress-europa-v1", "D-Day from the other side"],
+  ["formations", "Better move orders"],
+]
+
+# What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
+new = [
+  ["r-u-s-e-field-manual-v1", "1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too."],
+  ["m1-abrams", "A modern US tank with a 3D model of its own, the first model brought in with RUSE Studio's Import model."],
+  ["formations", "Pick a shape for your move orders with the number keys."],
+]
+
+# Each pick's card shows its own battle plan (a name from tools/page_plans.py).
+[pick_plans]
+"r-u-s-e-field-manual-v1" = "order-of-battle"
+"zombie-mode-v3" = "last-stand"
+"ruse-pinnacle-map-pack-v1" = "map-sheets"
+"navy-mod" = "battle-line"
+"operation-fortress-europa-v1" = "panzer-reserve"
+"formations" = "formations"
+
+[[section]]
+key = "new-units"
+title = "New units and big overhauls"
+tile = "Tanks, ships, whole-game rebalances"
+lead = "New tanks and ships, and mods that rebalance the whole game. A good place to start."
+plan = "arsenal"
+event = "Arsenal of Democracy · 1940"
+fact = "29 December 1940: Roosevelt calls America \"the great arsenal of democracy\"."
+mods = ["r-u-s-e-field-manual-v1", "m1-abrams", "navy-mod", "balance-overhaul-mod-v1", "balanced-realism-mod-v1",
+        "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1"]
+
+[[section]]
+key = "game-modes"
+title = "Game modes and challenges"
+tile = "Zombies, endless waves, 1 vs 15"
+lead = "New ways to play: survive zombies, endless waves, or a whole crowd of computer players."
+plan = "bastogne"
+event = "The Siege of Bastogne · December 1944"
+fact = "Surrounded at Bastogne, the 101st Airborne held out until Patton's tanks broke through on 26 December."
+mods = ["zombie-mode-v3", "endless-defence-v1", "1-vs-7-ai-v1", "1-vs-15-ai-v1", "sand-box-v1", "steel-ruse-game-v1"]
+
+[[section]]
+key = "operations"
+title = "Operations, campaigns and maps"
+tile = "New maps, operations, campaign fixes"
+lead = "New maps and operations, and changes to the campaign."
+plan = "dday"
+event = "D-Day · 6 June 1944"
+fact = "6 June 1944: more than 150,000 Allied troops landed on the beaches of Normandy."
+mods = ["ruse-pinnacle-map-pack-v1", "operation-overlord-v6", "operation-fortress-europa-v1", "montecassinomp",
+        "campaign-red-zone-fix", "static-battleship-all-operations-autofire", "static-battleship-all-operations-manualfire"]
+
+[[section]]
+key = "pick-your-army"
+title = "Pick your army"
+tile = "Tanks only, air only, no artillery"
+lead = "Limit what everyone can build, for a different kind of battle."
+plan = "kursk"
+event = "Kursk · July 1943"
+fact = "July 1943: at Kursk, thousands of tanks met in one of the largest tank battles in history."
+mods = ["tanks-only", "only-air-v1", "no-air-or-aa-v1", "no-arty-v1", "no-bunkers"]
+
+[[section]]
+key = "combat"
+title = "Combat and movement"
+tile = "Morale, range, speed, formations"
+lead = "How units fight, hold, move and line up."
+plan = "sickle"
+event = "Blitzkrieg · May 1940"
+fact = "May 1940: German panzers crossed the Ardennes and reached the Channel in ten days."
+mods = ["formations", "formation-tweaks-v1", "fnat-all-the-time-v1", "infinite-fanaticism", "no-regeneration",
+        "suppressing-fire-v1", "here-ill-hold-your-hand", "indirect-fire-for-everyone", "double-speed-range",
+        "half-speed-range"]
+
+[[section]]
+key = "terrain"
+title = "Forests, cover and sight"
+tile = "Forests, hiding, vision"
+lead = "Where units can go, where they can hide, and what they can see."
+plan = "hurtgen"
+event = "The Hürtgen Forest · 1944"
+fact = "September 1944 to February 1945: the long, costly fight through the Hürtgen Forest."
+mods = ["argonne-forrest-mod", "passable-forests", "complete-concealment-coverage-v1", "all-around-awareness"]
+
+[[section]]
+key = "air-war"
+title = "Air war"
+tile = "Fighters, bombers, airfields"
+lead = "Fighters, bombers and airfields."
+plan = "britain"
+event = "The Battle of Britain · 1940"
+fact = "Summer 1940: the Royal Air Force held the skies over Britain."
+mods = ["air-nerf-v1", "fixed-fighter-bomber-dodging-v1", "bigger-bomb-loads", "airfield-capacity",
+        "faster-multi-takeoff", "high-altitude-planes", "low-altitude-planes"]
+
+[[section]]
+key = "buildings"
+title = "Buildings and defences"
+tile = "Tougher bunkers, armed factories"
+lead = "Tougher buildings and bunkers, and factories that fight back or go anywhere."
+plan = "atlantic-wall"
+event = "The Atlantic Wall · 1942-44"
+fact = "1942 to 1944: Germany fortified the coast from Norway to the Spanish border."
+mods = ["2-0x-building-hp-v1", "8-0x-bunker-hp-v1", "armed-factories", "free-placement-factories"]
+
+[[section]]
+key = "economy"
+title = "Money, prices and research"
+tile = "Income, admin buildings, prices"
+lead = "Income, admin buildings, unit prices and research."
+plan = "convoy"
+event = "Lend-Lease · 1941"
+fact = "March 1941: Lend-Lease began sending American weapons and supplies to the Allies."
+mods = ["hq-economy-mod-v1", "0-5x-admin-cost-income-v1", "admins-1939-v1", "admins-1942-v1", "admins-removed-v1",
+        "10-0x-artillery-price-v1", "10-0x-assault-gun-price-v1", "10-0x-rocket-launcher-price-v1",
+        "separate-research-units-v1"]
+
+[[section]]
+key = "ai"
+title = "The computer player"
+tile = "Tougher, different AI"
+lead = "Change how the computer plays."
+plan = "tunny"
+event = "Colossus · Bletchley Park, 1944"
+fact = "1944: Colossus, one of the first electronic computers, helped break German codes at Bletchley Park."
+mods = ["super-aggressive-ai", "new-ai-doctrines"]
+
+[[section]]
+key = "fun"
+title = "Sound, looks and fun"
+tile = "Music, memes, the intro"
+lead = "Music, texts and the start-up video."
+plan = "camp-show"
+event = "USO Camp Shows · 1941"
+fact = "1941: the USO began bringing shows and music to the troops."
+mods = ["meme-descriptions", "meme-intro", "custom-music-ruse-menu-ref-1"]
+
+[[section]]
+key = "cheats"
+title = "Cheats and test tools"
+tile = "Offline fun and testing"
+lead = "Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build."
+plan = "fortitude"
+event = "Operation Fortitude · 1944"
+fact = "1944: a fake army of inflatable tanks fooled Germany about where D-Day would land."
+mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-supply-depot-v1", "kill-ruse-v1",
+        "no-fog-of-war", "nuclear-artillery-endgame", "open-world-all-maps-free-placement", "operations-solo-test",
+        "peashooter-snipers", "super-rate-of-fire", "super-speed-everything"]
+
+# One short line per mod, for players: what it does, from its own description.
+[hooks]
+"r-u-s-e-field-manual-v1" = "23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."
+"m1-abrams" = "A modern US tank with a 3D model of its own, built at the Armor Base beside the Sherman. Needs RUSE Launcher 0.4.6 or later."
+"navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
+"balance-overhaul-mod-v1" = "Tipsy3000's rebalance of the whole game, over a month in the making."
+"balanced-realism-mod-v1" = "Prices and build times from the real units' costs, balanced so the smaller nations can still win."
+"realistic-ground-war-v1" = "Nearly every ground unit, building and defence re-statted from real-world figures."
+"rscbm2-v1" = "Balance changes across ruses, the economy, recon, health and more."
+"rcrbm-2-v1" = "CHANDAWG2007's realistic balance mod. In his words: \"Find out for yourself.\""
+"zombie-mode-v3" = "Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."
+"endless-defence-v1" = "Endless waves of harder and harder random enemies. Reach 100,000 points or die trying."
+"1-vs-7-ai-v1" = "You against seven computer players at once."
+"1-vs-15-ai-v1" = "You against fifteen computer players at once."
+"sand-box-v1" = "One sandbox, $10,000 and every unit to play with."
+"steel-ruse-game-v1" = "No admin buildings or supply depots, and $800 to start."
+"ruse-pinnacle-map-pack-v1" = "The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more."
+"operation-overlord-v6" = "Prolution's Overlord: a longer time limit, extra units and a better scenario."
+"operation-fortress-europa-v1" = "Switch sides: hold the Atlantic Wall and drive the Allies back into the sea."
+"montecassinomp" = "The Monte Cassino tutorial, made for multiplayer with 2 or 3 teams."
+"campaign-red-zone-fix" = "Takes away the campaign's red zones, so your ruses and orders work everywhere."
+"static-battleship-all-operations-autofire" = "A commandable battleship as a fixed coastal gun, in every operation. AutoFire version."
+"static-battleship-all-operations-manualfire" = "The same coastal battleship, ManualFire version."
+"tanks-only" = "Every nation builds tanks and nothing else."
+"only-air-v1" = "Barracks and vehicle, gun and prototype factories are off the build menu: the air war only."
+"no-air-or-aa-v1" = "No aircraft and no anti-aircraft units for anyone."
+"no-arty-v1" = "No artillery for anyone."
+"no-bunkers" = "No new bunkers, nests or pillboxes. The ones already on a map stay."
+"formations" = "Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle."
+"formation-tweaks-v1" = "Bigger formations with more room between units; tanks keep closer together."
+"fnat-all-the-time-v1" = "Every unit ignores damage and never falls back, in operations too."
+"infinite-fanaticism" = "Units can't be pinned down: they fight until they're destroyed."
+"no-regeneration" = "No healing out of combat: damage stays."
+"suppressing-fire-v1" = "Rifles and machine guns hit an area."
+"here-ill-hold-your-hand" = "No unit opens fire on its own: everything waits for your attack order."
+"indirect-fire-for-everyone" = "Gives every unit and building the flag the game's artillery carries (thought to be indirect fire)."
+"double-speed-range" = "Units move twice as fast, and shoot and see twice as far."
+"half-speed-range" = "Units move at half speed, and shoot and see half as far."
+"argonne-forrest-mod" = "Forests work like towns on all 31 maps: no driving in, no shooting through."
+"passable-forests" = "Tanks, tank destroyers, AA vehicles and self-propelled guns can drive into forests."
+"complete-concealment-coverage-v1" = "Small units can hide anywhere on the map, not only in forests."
+"all-around-awareness" = "Every ground unit sees all the way round: no more sneaking up on a blind side."
+"air-nerf-v1" = "Fighters' strafing does less harm (every fighter but the Shinden)."
+"fixed-fighter-bomber-dodging-v1" = "Fighter-bombers' bombs fall four times faster."
+"bigger-bomb-loads" = "Bombers drop twice the bombs per pass, spread wider."
+"airfield-capacity" = "Airfields hold 128 planes instead of 8."
+"faster-multi-takeoff" = "Airfields hold 24 planes, and they take off and land with no wait."
+"high-altitude-planes" = "Every plane flies four times higher."
+"low-altitude-planes" = "Every plane flies at a quarter of its height."
+"2-0x-building-hp-v1" = "Every building has twice the hit points."
+"8-0x-bunker-hp-v1" = "Bunkers have eight times the hit points."
+"armed-factories" = "Every production building fires back with a light rifle turret."
+"free-placement-factories" = "Place production buildings anywhere, like bunkers, with no truck delivery."
+"hq-economy-mod-v1" = "Changes how much your HQ, admin buildings and supply depots pay you."
+"0-5x-admin-cost-income-v1" = "Admin buildings cost half and earn half, your HQ too."
+"admins-1939-v1" = "Build admin buildings in every era."
+"admins-1942-v1" = "Build admin buildings in every era but 1939."
+"admins-removed-v1" = "No admin buildings in any era or mode."
+"10-0x-artillery-price-v1" = "Artillery costs ten times as much."
+"10-0x-assault-gun-price-v1" = "Assault guns cost ten times as much."
+"10-0x-rocket-launcher-price-v1" = "Rocket launchers cost ten times as much."
+"separate-research-units-v1" = "Every upgrade gets its own menu entry, so the older versions can still be bought."
+"super-aggressive-ai" = "The computer attacks from the very start and holds nothing back, in every mode."
+"new-ai-doctrines" = "The Howitzer and Turtle doctrines become infantry only and tanks only, and the rest build infantry again."
+"meme-descriptions" = "Every unit and building gets a sarcastic nickname and a rewritten write-up."
+"meme-intro" = "Swaps the studio's start-up video for a meme clip."
+"custom-music-ruse-menu-ref-1" = "Replaces one of the game's music tracks with \"BoomBastic\"."
+"one-hp-units" = "One hit destroys anything."
+"example-cheat-economy-v1" = "$1 units and a huge economy: 9,999 to start, fast income."
+"cheat-mod-v2" = "Every unit and building costs $1 and builds at once."
+"infinite-supply-depot-v1" = "Supply depots that never run dry."
+"kill-ruse-v1" = "A ruse that destroys every enemy unit and building in a sector. Try it as hide and seek."
+"no-fog-of-war" = "See the whole map."
+"nuclear-artillery-endgame" = "Every nation's atomic cannon in the build menu, at $10,000."
+"open-world-all-maps-free-placement" = "Place buildings anywhere, and every map opened up edge to edge. Offline test only."
+"operations-solo-test" = "Two co-op operations set to one player. Experimental."
+"peashooter-snipers" = "Every weapon reaches across the map, and every hit does 2 damage."
+"super-rate-of-fire" = "Every weapon fires as fast as the game allows, with five times the shots per burst."
+"super-speed-everything" = "Every unit, truck and plane moves at a huge, flat speed."
