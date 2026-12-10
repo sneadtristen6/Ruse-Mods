@@ -311,6 +311,39 @@ def get_button() -> str:
     return svg(w, h, "", tag_shape(2, 1, text, 14), "Download")
 
 
+def plate(title: str, kicker: str, line: str, seed: int = 7) -> str:
+    """A repository's banner: the plain chart (no drawing), a kicker line, the title, the red rule, one plain line.
+    Used by the other repositories' pages (each one's .github/page/make_art.py)."""
+    w, h = 1280, 240
+    defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
+    body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>", words(GILL, kicker.upper(), 17, 60, 62,
+                                                                                  GOLD, spacing=2, edge=3)]
+    ts = fit(STENCIL, title.upper(), 76, w - 140, 2)
+    tw = STENCIL.width(title.upper(), ts, 2)
+    body.append('<g mask="url(#worn)">' + words(STENCIL, title.upper(), ts, 56, 142, CREAM, spacing=2, edge=6)
+                + "</g>")
+    body.append(f'<path d="M60,162 C200,157 380,166 {min(w - 80, tw + 58):.0f},159" stroke="{RED}" '
+                f'stroke-width="5" fill="none" stroke-linecap="round"/>')
+    body.append(words(GILL_C, line, fit(GILL_C, line, 24, w - 130), 60, 204, CREAM_D, edge=2.5))
+    body.append(border(w, h))
+    return svg(w, h, defs, "".join(body), f"{title}. {line}")
+
+
+def button(text: str, arrow: bool = True) -> str:
+    """A big flat button for a page's top (download or support): navy, a thin brass line, cream letters."""
+    size = 16
+    tw = GILL.width(text.upper(), size, 1.4)
+    w, h = int(tw + (62 if arrow else 40)), 42
+    x = 34 if arrow else 20
+    body = (f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="5" fill="{NAVY_D}" stroke="{BRASS}" '
+            f'stroke-width="1.6"/>')
+    if arrow:
+        body += (f'<path d="M19,11 V30 M13,24 L19,30 L25,24" stroke="{GOLD}" stroke-width="2.4" fill="none" '
+                 f'stroke-linecap="round" stroke-linejoin="round"/>')
+    body += words(GILL, text.upper(), size, x, h / 2 + size * .36, CREAM, spacing=1.4)
+    return svg(w, h, "", body, text)
+
+
 def new_mark() -> str:
     w, h = 44, 20
     return svg(w, h, "", f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="3" fill="{RED}"/>'
