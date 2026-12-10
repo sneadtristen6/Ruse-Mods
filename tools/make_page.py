@@ -4,9 +4,9 @@
     python tools/make_page.py --check  say what's wrong with the layout (a mod in no section, a hook missing), write nothing
 
 The page's fixed text (how to install, adding a mod, copyright) is tools/page_template.md; {{NAME}} marks where the
-made parts go. The pictures are drawn by tools/page_art.py (the look of the Crossing The T channel and the R.U.S.E. 2.0 Patreon) and tools/page_plans.py (a
-battle plan for each card), with their
-lettering from Windows' own fonts, so this runs on Windows."""
+made parts go. The pictures are drawn by tools/page_art.py (the look of the Crossing The T channel and
+the R.U.S.E. 2.0 Patreon; the banner's battle plan is tools/page_plans.py), with their lettering from Windows' own
+fonts, so this runs on Windows. No mod and no section gets a drawing of its own: their cards are plain."""
 from __future__ import annotations
 
 import argparse
@@ -31,7 +31,7 @@ def problems(mods: list[dict], layout: dict) -> list[str]:
     ids = {m["id"] for m in mods}
     out, seen = [], {}
     for s in layout["section"]:
-        for key in ("key", "title", "tile", "lead", "plan", "event", "fact"):
+        for key in ("key", "title", "tile", "lead", "event", "fact"):
             if key not in s:
                 out.append(f"section {s.get('key', '?')} has no `{key}`")
         for i in s["mods"]:
@@ -48,10 +48,6 @@ def problems(mods: list[dict], layout: dict) -> list[str]:
     for i, _ in layout.get("picks", []) + layout.get("new", []):
         if i not in ids:
             out.append(f"`{i}` (picks or new) isn't in index.toml")
-    from page_plans import PLANS
-    for s in layout["section"]:
-        if s.get("plan") and s["plan"] not in PLANS:
-            out.append(f"section {s['key']}: no plan called `{s['plan']}` in tools/page_plans.py")
     if len(layout.get("picks", [])) > 6:
         out.append("more than 6 picks")
     return out
@@ -68,13 +64,13 @@ def release_page(m: dict) -> str:
 
 def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, str]]:
     import page_art as art
-    from page_plans import PLANS
+    from page_plans import surigao
 
     by_id = {m["id"]: m for m in mods}
     hooks = layout["hooks"]
     sections = layout["section"]
     new_ids = {i for i, _ in layout.get("new", [])}
-    assets = {"banner.svg": art.banner(len(mods), len(sections), PLANS["surigao"]()), "get.svg": art.get_button(),
+    assets = {"banner.svg": art.banner(len(mods), len(sections), surigao()), "get.svg": art.get_button(),
               "new.svg": art.new_mark()}
 
     picks = []
@@ -89,8 +85,8 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
     tiles = []
     for k, s in enumerate(sections):
         n = len(s["mods"])
-        assets[f"tile-{s['key']}.svg"] = art.tile(s, n, 200 + 5 * k, PLANS[s["plan"]]())
-        assets[f"head-{s['key']}.svg"] = art.strip(s, n, 300 + 5 * k, PLANS[s["plan"]]())
+        assets[f"tile-{s['key']}.svg"] = art.tile(s, n, 200 + 5 * k)
+        assets[f"head-{s['key']}.svg"] = art.strip(s, n, 300 + 5 * k)
         tiles.append(f'<td><a href="#{s["key"]}"><img src="assets/tile-{s["key"]}.svg" width="290" '
                      f'alt="{escape(s["title"])}: {n} mods"></a></td>')
     nav = "<table>\n" + "\n".join(

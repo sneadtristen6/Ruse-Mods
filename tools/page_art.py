@@ -1,7 +1,6 @@
 """The mod list page's pictures, in the look of the owner's Crossing The T channel and his R.U.S.E. 2.0 Patreon: a
-navy naval chart with engraved waves and hatched land, the plans of real Second World War battles drawn on it in cream,
-gold and signal red, and cream stencil lettering. Each section has its own plan (tools/page_plans.py);
-a mod's own card has no picture made up for it.
+navy naval chart with engraved waves, cream stencil lettering, gold and signal red. Only the banner carries a drawing
+(Surigao Strait, tools/page_plans.py); the section cards and the mods' cards are plain, with no picture made up for any.
 
 Everything is plain SVG drawn here; the lettering is drawn as outlines from Windows' own fonts (Stencil, Gill Sans MT,
 Courier New: tools/fontpath.py), so GitHub shows it the same everywhere. The same inputs always give the same files."""
@@ -30,17 +29,6 @@ CREAM_D = "#c9bc98"
 BRASS = "#d29a48"
 GOLD = "#f4b63e"
 RED = "#e2583a"
-
-
-class Rand:
-    """A small fixed random series, so a picture comes out the same every time."""
-
-    def __init__(self, seed: int):
-        self.s = seed * 2654435761 % 2 ** 32 or 1
-
-    def __call__(self) -> float:
-        self.s = (1103515245 * self.s + 12345) % 2 ** 31
-        return self.s / 2 ** 31
 
 
 def words(font: Font, s: str, size: float, x: float, y: float, fill: str, anchor: str = "start",
@@ -167,37 +155,6 @@ def curve_points(pts, per=14):
     return out
 
 
-def big_arrow(pts, w0, w1, fill, edge=INK, dash=False) -> str:
-    """A thick operations arrow along the points, narrowing from w0 to w1, with its head at the last point."""
-    s = curve_points(pts)
-    lens = [0.0]
-    for a, b in zip(s, s[1:]):
-        lens.append(lens[-1] + math.dist(a, b))
-    total = lens[-1]
-    head = w1 * 2.6
-    k = max(1, next((i for i, l in enumerate(lens) if l > total - head), len(s) - 1))
-    left, right = [], []
-    for i in range(k + 1):
-        a, b = s[max(0, i - 1)], s[min(len(s) - 1, i + 1)]
-        nx, ny = -(b[1] - a[1]), b[0] - a[0]
-        m = math.hypot(nx, ny) or 1
-        nx, ny = nx / m, ny / m
-        wid = (w0 + (w1 - w0) * lens[i] / total) / 2
-        left.append((s[i][0] + nx * wid, s[i][1] + ny * wid))
-        right.append((s[i][0] - nx * wid, s[i][1] - ny * wid))
-    base, tip = s[k], s[-1]
-    nx, ny = -(tip[1] - base[1]), tip[0] - base[0]
-    m = math.hypot(nx, ny) or 1
-    hw = w1 * 1.35
-    hl, hr = (base[0] + nx / m * hw, base[1] + ny / m * hw), (base[0] - nx / m * hw, base[1] - ny / m * hw)
-    poly = left + [hl, tip, hr] + right[::-1]
-    d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in poly) + " Z"
-    if dash:
-        return f'<path d="{d}" fill="{fill}" fill-opacity=".18" stroke="{fill}" stroke-width="1.6" ' \
-               f'stroke-dasharray="6 4"/>'
-    return f'<path d="{d}" fill="{fill}" stroke="{edge}" stroke-width="1.6"/>'
-
-
 def line_arrow(pts, color, width=1.6, dash="5 4") -> str:
     s = curve_points(pts)
     tip, base = s[-1], s[-4] if len(s) > 4 else s[0]
@@ -220,26 +177,6 @@ def label(s, x, y, size=9, color=CREAM, anchor="middle", font=None) -> str:
     return words(font or TYPE, s, size, x, y, color, anchor, 0.6, edge=2.6)
 
 
-def town(x, y, name, size=8.5, dx=0, dy=-7, anchor="middle") -> str:
-    return (f'<circle cx="{x}" cy="{y}" r="3.2" fill="{CREAM}" stroke="{INK}" stroke-width="1.2"/>'
-            + label(name, x + dx, y + dy, size, CREAM, anchor))
-
-
-def unit(x, y, kind="inf", color=CREAM, s=1.0, dashed=False, enemy=False) -> str:
-    """A unit marker: a NATO-style box for friends, a diamond for the enemy."""
-    if enemy:
-        return (f'<g transform="translate({x:.1f},{y:.1f}) scale({s})"><rect x="-6" y="-6" width="12" height="12" '
-                f'transform="rotate(45)" fill="{RED}" stroke="{INK}" stroke-width="1.3"/></g>')
-    dash = ' stroke-dasharray="3 2"' if dashed else ""
-    sign = {"inf": '<path d="M-9,-6 L9,6 M9,-6 L-9,6"/>',
-            "arm": '<ellipse rx="5.8" ry="3.2"/>',
-            "air": '<path d="M-9,-6 L9,6 M9,-6 L-9,6"/><path d="M-4,5.5 Q0,2 4,5.5"/>',
-            "art": f'<circle r="2" fill="{color}"/>'}[kind]
-    return (f'<g transform="translate({x:.1f},{y:.1f}) scale({s})">'
-            f'<rect x="-10" y="-7" width="20" height="14" fill="{NAVY_D}" fill-opacity=".85" stroke="{color}" '
-            f'stroke-width="1.5"{dash}/><g fill="none" stroke="{color}" stroke-width="1.3">{sign}</g></g>')
-
-
 def ship_top(x, y, length, ang, fill=CREAM, edge=INK) -> str:
     """A warship seen from above, its bow along `ang` degrees."""
     L, B = length, length * 0.15
@@ -259,33 +196,7 @@ def fire(x1, y1, x2, y2, color=GOLD) -> str:
             f'<circle cx="{x2:.1f}" cy="{y2:.1f}" r="3" fill="{color}" fill-opacity=".85"/></g>')
 
 
-def plane(x, y, s=1.0, ang=0, fill=INK) -> str:
-    return (f'<g transform="translate({x:.1f},{y:.1f}) rotate({ang}) scale({s})" fill="{fill}">'
-            f'<rect x="-1.4" y="-8" width="2.8" height="16" rx="1.4"/><rect x="-10" y="-2.5" width="20" height="3.6" '
-            f'rx="1.5"/><rect x="-4.5" y="5" width="9" height="2.2" rx="1"/></g>')
-
-
-def tree(x, y, s=1.0, color=CREAM) -> str:
-    return (f'<path d="M{x:.1f},{y - 7 * s:.1f} L{x - 4 * s:.1f},{y:.1f} H{x + 4 * s:.1f} Z M{x:.1f},{y:.1f} '
-            f'V{y + 2.5 * s:.1f}" fill="none" stroke="{color}" stroke-width=".9"/>')
-
-
-def stars(cx, cy, r1, r2, fill) -> str:
-    pts = []
-    for k in range(10):
-        r = r1 if k % 2 == 0 else r2
-        a = -math.pi / 2 + k * math.pi / 5
-        pts.append(f"{cx + r * math.cos(a):.1f},{cy + r * math.sin(a):.1f}")
-    return f'<polygon points="{" ".join(pts)}" fill="{fill}"/>'
-
-
 # --- the cards ---
-
-def head_fade(stop: float) -> str:
-    """A dark band down from the top, so the line of words there reads over the plan."""
-    return (f'<linearGradient id="head" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{NAVY_D}" '
-            f'stop-opacity=".88"/><stop offset="{stop}" stop-color="{NAVY_D}" stop-opacity="0"/></linearGradient>')
-
 
 def place(plan_body: str, x, y, w, h, scale) -> str:
     """A plan (drawn in a 400 x 200 box) placed with its centre at the middle of (x, y, w, h)."""
@@ -321,17 +232,12 @@ def banner(n_mods: int, n_sections: int, plan_body: str) -> str:
     return svg(w, h, defs, "".join(body), f"R.U.S.E. 2.0 community mods: {n_mods} mods")
 
 
-def tile(s: dict, n: int, seed: int, plan_body: str) -> str:
-    w, h = 380, 224
-    defs = chart_defs(seed, w, h) + head_fade(.2) + \
-        f'<linearGradient id="foot" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="{NAVY_D}" ' \
-        f'stop-opacity="0"/><stop offset=".72" stop-color="{NAVY_D}" stop-opacity=".88"/><stop offset="1" ' \
-        f'stop-color="{NAVY_D}" stop-opacity=".96"/></linearGradient>' + \
-        f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
-    body = [f'<g clip-path="url(#card)">', sea(w, h), place(plan_body, 0, 6, w, 200, 0.95),
-            f'<rect width="{w}" height="{h}" fill="url(#foot)"/><rect width="{w}" height="{h}" fill="url(#head)"/>',
-            finish(w, h), "</g>",
-            words(GILL, s["event"].upper(), fit(GILL, s["event"].upper(), 12, w - 36, 1.2), 18, 28, GOLD,
+def tile(s: dict, n: int, seed: int) -> str:
+    """A section's card in "Find a mod": plain chart, its event, its title, how many mods (no drawing)."""
+    w, h = 380, 150
+    defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
+    body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>",
+            words(GILL, s["event"].upper(), fit(GILL, s["event"].upper(), 12, w - 36, 1.2), 18, 30, GOLD,
                   spacing=1.2, edge=3)]
     size, lines = fit_lines(STENCIL, s["title"].upper(), 26, 17, w - 36, 2)
     y = h - 40 - (len(lines) - 1) * (size + 3)
@@ -344,26 +250,21 @@ def tile(s: dict, n: int, seed: int, plan_body: str) -> str:
     return svg(w, h, defs, "".join(body), f"{s['title']}: {n} mods")
 
 
-def strip(s: dict, n: int, seed: int, plan_body: str) -> str:
-    """The head of a section: its battle's plan, its title, and a line of history."""
-    w, h = 1000, 176
-    defs = chart_defs(seed, w, h) + \
-        f'<linearGradient id="left" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{NAVY_D}" ' \
-        f'stop-opacity=".95"/><stop offset=".45" stop-color="{NAVY_D}" stop-opacity=".9"/><stop offset=".62" ' \
-        f'stop-color="{NAVY_D}" stop-opacity="0"/></linearGradient>' + \
-        f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
-    body = [f'<g clip-path="url(#card)">', sea(w, h), place(plan_body, 560, 0, 440, h, 1.05),
-            f'<rect width="{w}" height="{h}" fill="url(#left)"/>', finish(w, h), "</g>",
+def strip(s: dict, n: int, seed: int) -> str:
+    """The head of a section: plain chart, its event, its title, and a line of history (no drawing)."""
+    w, h = 1000, 160
+    defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
+    body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>",
             words(GILL, s["event"].upper(), 14, 30, 38, GOLD, spacing=2, edge=3)]
     title = s["title"].upper()
-    ts = fit(STENCIL, title, 40, 520, 1)
+    ts = fit(STENCIL, title, 40, 900, 1)
     tw = STENCIL.width(title, ts, 1)
     body.append('<g mask="url(#worn)">' + words(STENCIL, title, ts, 28, 86, CREAM, spacing=1, edge=5) + "</g>")
-    body.append(f'<path d="M30,100 C150,96 330,104 {min(520, tw) + 26:.0f},98" stroke="{RED}" stroke-width="4" '
+    body.append(f'<path d="M30,100 C150,96 330,104 {min(900, tw) + 26:.0f},98" stroke="{RED}" stroke-width="4" '
                 f'fill="none" stroke-linecap="round"/>')
-    for k, line in enumerate(wrap(TYPE, s["fact"], 13.5, 520, 2)):
+    for k, line in enumerate(wrap(TYPE, s["fact"], 13.5, 900, 2)):
         body.append(words(TYPE, line, 13.5, 30, 128 + k * 18, CREAM_D, edge=2))
-    body.append(words(GILL, f"{n} MODS", 15, 548, 38, CREAM, "end", 2, edge=3))
+    body.append(words(GILL, f"{n} MODS", 15, w - 30, 38, CREAM, "end", 2, edge=3))
     body.append(border(w, h))
     return svg(w, h, defs, "".join(body), f"{s['title']}: {n} mods. {s['event']}. {s['fact']}")
 
