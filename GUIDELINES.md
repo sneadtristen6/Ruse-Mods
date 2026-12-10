@@ -33,7 +33,10 @@ RUSE Mod Manager, or both.
 ## How a mod gets on the list
 
 1. Open **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** (RUSE Studio's
-   **Publish** opens it filled in) and attach your mod as a `.zip`.
+   **Publish** opens it filled in) and attach your mod as a `.zip`. A mod bigger than 25 MB goes on a release of your
+   own on GitHub, with its link in the form:
+   [how](https://github.com/sneadtristen6/Ruse-Mods#sending-a-mod-bigger-than-25-mb). The list takes mod files up to
+   200 MB.
 2. An automatic check reads the file (it never runs anything in it) and comments within a few minutes. It refuses
    programs and anything that writes outside the game's data, and marks mods that change the game's scripts for a
    closer look.

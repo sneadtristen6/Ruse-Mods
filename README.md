@@ -152,10 +152,32 @@ Never installed unless you pick them. In multiplayer and co-op, a game built wit
 
 ## Made a mod? Add it here
 
-1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod to attach. (Made with RUSE Mod Manager? Open the form yourself and attach your `.rmod` in a `.zip`.)
+1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod. Up to 25 MB, drag the `.zip` into the form. Bigger than that, see [Sending a mod bigger than 25 MB](#sending-a-mod-bigger-than-25-mb) below. (Made with RUSE Mod Manager? Open the form yourself and attach your `.rmod` in a `.zip`.)
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 
 What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
+
+### Sending a mod bigger than 25 MB
+
+GitHub takes files up to 25 MB in the form. A bigger one shows "Failed to upload", and nothing reaches us. For a bigger
+mod, put the file on a release of your own on GitHub (free, all in the browser):
+
+1. Make a public repository: open [github.com/new](https://github.com/new), give it any name (for example
+   `my-ruse-mods`), choose **Public**, tick **Add a README file**, and press **Create repository**.
+2. On it, open **Releases**, then **Create a new release** (or go to `github.com/<you>/<repository>/releases/new`).
+   Under **Choose a tag**, type the version, for example `v0.1.0`, and pick **Create new tag**. Give it your mod's
+   name as the title.
+3. Drag your mod's `.zip` into the box at the bottom (**Attach binaries**), wait until it has uploaded, and press
+   **Publish release**.
+4. Under **Assets**, right-click the `.zip` and copy its link. It looks like
+   `https://github.com/<you>/<repository>/releases/download/v0.1.0/<your mod>.zip`.
+5. Paste that link under **The mod file** in the [Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)
+   form. Already sent the form? Edit your issue (the **...** menu on it, then **Edit**) and paste the link there:
+   the automatic check reads it when the issue is edited. It doesn't read links in comments.
+
+The list takes mod files up to 200 MB, and only links to files on GitHub (a release, or a file attached here), so
+the check can read them. Keep your release up until your mod is on the list. After that, we keep our own copy on the
+list's releases, with your name as its author.
 
 Experienced with GitHub? A pull request that adds your entry to `index.toml` works too; we run the same check on it before merging (`python tools/check_submission.py <your mod>`).
