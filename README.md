@@ -176,8 +176,7 @@ mod, put the file on a release of your own on GitHub (free, all in the browser):
    form. Already sent the form? Edit your issue (the **...** menu on it, then **Edit**) and paste the link there:
    the automatic check reads it when the issue is edited. It doesn't read links in comments.
 
-The list takes mod files up to 200 MB, and only links to files on GitHub (a release, or a file attached here), so
-the check can read them. Keep your release up until your mod is on the list. After that, we keep our own copy on the
+There's no size limit on a mod's file. The check reads only links to files on GitHub (a release, or a file attached here). Keep your release up until your mod is on the list. After that, we keep our own copy on the
 list's releases, with your name as its author.
 
 Experienced with GitHub? A pull request that adds your entry to `index.toml` works too; we run the same check on it before merging (`python tools/check_submission.py <your mod>`).

@@ -27,7 +27,6 @@ from pathlib import PurePosixPath
 RUNNABLE = {".py", ".pyc", ".pyo", ".pyw", ".pyd", ".xyz", ".ipk", ".exe", ".dll", ".com", ".scr", ".msi", ".bat",
             ".cmd", ".ps1", ".vbs", ".js", ".jar"}
 GAME_SCRIPTS = {".xyz", ".ipk"}          # the game's own scripts: allowed in a .rmod, said in the form, reviewed
-MAX_FILE = 200 * 1024 * 1024             # the biggest mod file we take
 MAX_UNPACKED = 1024 * 1024 * 1024        # what its contents may add up to (a zip that grows past this is refused)
 MAX_FILES = 20000
 ID = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -184,9 +183,6 @@ def check_package(z: zipfile.ZipFile, where: str, rep: Report) -> None:
 
 
 def check_file(name: str, raw: bytes, rep: Report, index_text: str | None = None) -> None:
-    if len(raw) > MAX_FILE:
-        rep.refused.append(f"The file is {len(raw) // 1_000_000} MB; the list takes up to {MAX_FILE // 1_000_000} MB.")
-        return
     if name.lower().endswith(".rmod"):
         check_rmod(raw, name, rep)
     elif raw[:4] == b"PK\x03\x04":
@@ -227,7 +223,7 @@ def main(argv=None) -> int:
     ap.add_argument("--report", help="write the report (Markdown) here too")
     args = ap.parse_args(argv)
     with open(args.file, "rb") as f:
-        raw = f.read(MAX_FILE + 1)
+        raw = f.read()  # no size limit on a mod's file (the owner, 2026-12-09)
     rep = Report()
     index_text = open(args.index, encoding="utf-8").read() if args.index else None
     check_file(args.file.replace("\\", "/").rsplit("/", 1)[-1], raw, rep, index_text)

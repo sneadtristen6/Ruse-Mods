@@ -129,7 +129,6 @@ body:
         it first). Bigger than 25 MB: GitHub won't take it here and shows
         "Failed to upload". Put it on a release of your own on GitHub and paste the file's link here instead:
         [how, step by step](https://github.com/sneadtristen6/Ruse-Mods#sending-a-mod-bigger-than-25-mb).
-        The list takes mod files up to 200 MB.
     validations:
       required: true
   - type: checkboxes

@@ -32,7 +32,7 @@ def find_url(body: str) -> str | None:
 def download(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "Ruse-Mods submission check"})
     with urllib.request.urlopen(req, timeout=60) as r:  # noqa: S310 (https only: ALLOWED)
-        data = r.read(cs.MAX_FILE + 1)
+        data = r.read()  # no size limit on a mod's file (the owner, 2026-12-09)
     return data
 
 
