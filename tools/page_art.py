@@ -1,7 +1,7 @@
 """The mod list page's pictures, in the look of the owner's Crossing The T channel and his R.U.S.E. 2.0 Patreon: a
 navy naval chart with engraved waves and hatched land, the plans of real Second World War battles drawn on it in cream,
-gold and signal red, and cream stencil lettering. Each section and each pick has its own plan (tools/page_plans.py),
-so no two cards look alike.
+gold and signal red, and cream stencil lettering. Each section has its own plan (tools/page_plans.py);
+a mod's own card has no picture made up for it.
 
 Everything is plain SVG drawn here; the lettering is drawn as outlines from Windows' own fonts (Stencil, Gill Sans MT,
 Courier New: tools/fontpath.py), so GitHub shows it the same everywhere. The same inputs always give the same files."""
@@ -368,20 +368,16 @@ def strip(s: dict, n: int, seed: int, plan_body: str) -> str:
     return svg(w, h, defs, "".join(body), f"{s['title']}: {n} mods. {s['event']}. {s['fact']}")
 
 
-def pick_card(m: dict, reason: str, hook: str, size_text: str, seed: int, plan_body: str) -> str:
-    w, h = 440, 360
-    defs = chart_defs(seed, w, h) + head_fade(.13) + \
-        f'<linearGradient id="foot" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="{NAVY_D}" ' \
-        f'stop-opacity="0"/><stop offset=".64" stop-color="{NAVY_D}" stop-opacity=".9"/><stop offset="1" ' \
-        f'stop-color="{NAVY_D}" stop-opacity=".97"/></linearGradient>' + \
-        f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
-    body = [f'<g clip-path="url(#card)">', sea(w, h), place(plan_body, 0, 14, w, 200, 1.0),
-            f'<rect width="{w}" height="{h}" fill="url(#foot)"/><rect width="{w}" height="{h}" fill="url(#head)"/>',
-            finish(w, h), "</g>",
-            words(GILL, reason.upper(), fit(GILL, reason.upper(), 13, w - 40, 1.5), 22, 30, GOLD, spacing=1.5,
+def pick_card(m: dict, reason: str, hook: str, size_text: str, seed: int) -> str:
+    """A pick: the same plain card for every mod (no picture made up for it): why to try it, its name, its maker,
+    what it does, the download."""
+    w, h = 440, 250
+    defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
+    body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>",
+            words(GILL, reason.upper(), fit(GILL, reason.upper(), 13, w - 40, 1.5), 22, 34, GOLD, spacing=1.5,
                   edge=3)]
     size, lines = fit_lines(STENCIL, m["name"].upper(), 32, 22, w - 44, 2)
-    y = 238 - (len(lines) - 1) * (size + 2)
+    y = 82
     for line in lines:
         body.append(words(STENCIL, line, size, 22, y, CREAM, spacing=1, edge=5))
         y += size + 2

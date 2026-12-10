@@ -52,10 +52,6 @@ def problems(mods: list[dict], layout: dict) -> list[str]:
     for s in layout["section"]:
         if s.get("plan") and s["plan"] not in PLANS:
             out.append(f"section {s['key']}: no plan called `{s['plan']}` in tools/page_plans.py")
-    for i, _ in layout.get("picks", []):
-        plan = layout.get("pick_plans", {}).get(i)
-        if plan not in PLANS:
-            out.append(f"pick `{i}` has no plan in [pick_plans] that tools/page_plans.py draws")
     if len(layout.get("picks", [])) > 6:
         out.append("more than 6 picks")
     return out
@@ -84,8 +80,7 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
     picks = []
     for k, (i, reason) in enumerate(layout.get("picks", [])):
         m = by_id[i]
-        assets[f"pick-{i}.svg"] = art.pick_card(m, reason, hooks[i], size_text(m["size"]), 100 + 7 * k,
-                                                  PLANS[layout["pick_plans"][i]]())
+        assets[f"pick-{i}.svg"] = art.pick_card(m, reason, hooks[i], size_text(m["size"]), 100 + 7 * k)
         picks.append(f'<td><a href="{m["download"]}"><img src="assets/pick-{i}.svg" width="420" '
                      f'alt="{escape(m["name"])} by {escape(m["author"])}: {escape(hooks[i])}"></a></td>')
     picks_html = "<table>\n" + "\n".join(

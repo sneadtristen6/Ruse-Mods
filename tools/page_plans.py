@@ -1,4 +1,4 @@
-"""The battle plans drawn on the mod list page's cards, one per section and per pick, so no two cards look alike.
+"""The battle plans drawn on the mod list page's banner and section cards: one per section, never one per mod.
 Each is drawn in a 400 x 200 box on page_art's navy chart: land hatched, the friendly side in cream and gold, the
 enemy in signal red. They are drawings of the events named on the cards, not exact maps.
 
@@ -325,112 +325,6 @@ def fortitude() -> str:
     return "".join(o)
 
 
-def order_of_battle() -> str:
-    """An order of battle: one headquarters, its branches, its units."""
-    o = [f'<rect x="176" y="22" width="48" height="26" fill="{NAVY}" stroke="{GOLD}" stroke-width="1.8"/>',
-         f'<path d="M184,22 V8 M184,8 h14 v8 h-14" stroke="{GOLD}" stroke-width="1.6" fill="{GOLD}"/>',
-         label("HQ", 200, 40, 11, GOLD)]
-    branches = [(70, "arm"), (160, "inf"), (240, "art"), (330, "air")]
-    o.append(f'<path d="M200,48 V66 M70,66 H330" stroke="{CREAM_D}" stroke-width="1.4"/>')
-    for k, (x, kind) in enumerate(branches):
-        o.append(f'<path d="M{x},66 V84 M{x},98 V112 M{x - 30},112 H{x + 30}" stroke="{CREAM_D}" stroke-width="1.2"/>')
-        o.append(unit(x, 91, kind, CREAM, 1.0))
-        for j, dx in enumerate((-30, 0, 30)):
-            o.append(f'<path d="M{x + dx},112 V126" stroke="{CREAM_D}" stroke-width="1.2"/>')
-            o.append(unit(x + dx, 134, kind, GOLD if (k + j) % 2 else CREAM, .85))
-    o.append(label("ORDER OF BATTLE", 200, 176, 11, CREAM_D))
-    return "".join(o)
-
-
-def last_stand() -> str:
-    """A last stand: the town held in a ring, the horde closing from every side."""
-    cx, cy = 200, 96
-    o = [all_land(), woods(50, 17, ((cx, cy, 90),)),
-         f'<rect x="{cx - 34}" y="{cy - 26}" width="68" height="52" fill="none" stroke="{CREAM}" stroke-width="2" '
-         f'stroke-dasharray="6 3"/>']
-    o += [unit(cx + dx, cy + dy, k, CREAM, .8) for dx, dy, k in ((-22, -14, "inf"), (22, -14, "inf"), (-22, 14, "art"),
-                                                              (22, 14, "arm"))]
-    r = Rand(31)
-    for k in range(26):
-        a = 2 * math.pi * k / 26 + r() * .2
-        d = 70 + 60 * r()
-        x, y = cx + d * math.cos(a), cy + d * .7 * math.sin(a)
-        o.append(line_arrow([(x, y), (cx + (d - 22) * math.cos(a), cy + (d - 22) * .7 * math.sin(a))], RED, 1.1, None))
-        o.append(unit(x, y, enemy=True, s=.75))
-    o.append(label("LAST STAND", cx, cy - 32, 9, GOLD))
-    return "".join(o)
-
-
-def map_sheets() -> str:
-    """A pack of maps: six sheets laid out on the chart table, each its own ground."""
-    r = Rand(52)
-    o = []
-    for k in range(6):
-        x, y = 70 + (k % 3) * 130, 52 + (k // 3) * 86
-        ang = (r() - .5) * 8
-        pts = [(x + (14 + 22 * r()) * math.cos(a), y + (10 + 14 * r()) * math.sin(a))
-               for a in (j * math.pi / 5 for j in range(10))]
-        o.append(f'<g transform="rotate({ang:.1f} {x} {y})"><rect x="{x - 56}" y="{y - 34}" width="112" height="68" '
-                 f'fill="{NAVY}" stroke="{CREAM}" stroke-width="1.6"/><rect x="{x - 56}" y="{y - 34}" width="112" '
-                 f'height="68" fill="url(#waves)"/>{land(poly(pts))}'
-                 f'<path d="M{x - 56},{y - 34} h14 M{x - 56},{y - 34} v10 M{x + 56},{y + 34} h-14 M{x + 56},{y + 34} '
-                 f'v-10" stroke="{GOLD}" stroke-width="2.4"/>' + label(f"No.{k + 1}", x + 44, y + 28, 8, CREAM, "end")
-                 + "</g>")
-    return "".join(o)
-
-
-def battle_line() -> str:
-    """A fleet action: two battle lines side by side, trading broadsides."""
-    ours = [(80 + 60 * k, 56) for k in range(5)]
-    theirs = [(56 + 60 * k, 126) for k in range(5)]
-    o = []
-    for (x, y), (tx, ty) in zip(ours, theirs):
-        o += [f'<path d="M{x - 40},{y} H{x - 14}" stroke="{CREAM}" stroke-opacity=".35" stroke-width="1"/>',
-              f'<path d="M{tx - 40},{ty} H{tx - 14}" stroke="{CREAM}" stroke-opacity=".35" stroke-width="1"/>',
-              fire(x + 4, y + 4, tx + 10, ty - 6), fire(tx, ty - 4, x - 6, y + 8, RED)]
-    r = Rand(64)
-    for _ in range(12):
-        x, y = 40 + 330 * r(), (50 if r() < .5 else 120) + 22 * r() - 4
-        o.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{2 + 3 * r():.1f}" fill="none" stroke="{CREAM}" '
-                 f'stroke-opacity=".7"/>')
-    o += [ship_top(x, y, 40, 0) for x, y in ours] + [ship_top(x, y, 40, 0, fill=RED) for x, y in theirs]
-    o += [label("BATTLE LINE", 200, 34, 9, GOLD), label("ENEMY LINE", 200, 156, 9, RED)]
-    return "".join(o)
-
-
-def panzer_reserve() -> str:
-    """D-Day from the other side: the beachheads on the coast below, the panzer reserve sent down to meet them."""
-    o = [land(poly([(-90, -40), (490, -40), (490, 150), (400, 140), (320, 146), (240, 140), (160, 148), (80, 142),
-                    (-90, 150)]))]
-    for x in (110, 220, 310):
-        o.append(f'<path d="M{x - 22},{146} A22,18 0 0 1 {x + 22},{146}" fill="{GOLD}" fill-opacity=".2" '
-                 f'stroke="{GOLD}" stroke-width="1.6" stroke-dasharray="4 3"/>')
-        o += [ship_top(x + dx, 170 + dy, 12, -90, fill=CREAM) for dx, dy in ((-12, 6), (6, 14), (18, 0))]
-    for (x0, y0), (x1, y1) in (((70, 8), (104, 120)), ((210, 0), (216, 112)), ((350, 14), (306, 118))):
-        o.append(big_arrow([(x0, y0), ((x0 + x1) / 2, (y0 + y1) / 2 - 6), (x1, y1)], 18, 11, RED))
-        o.append(unit(x0, y0 + 14, "arm", RED, .95))
-    o += [town(262, 92, "CAEN", 9, dx=8, dy=3, anchor="start"), label("PANZER RESERVE", 136, 16, 9, RED, "start"),
-          label("THE BEACHHEADS", 380, 190, 8.5, GOLD, "end")]
-    return "".join(o)
-
-
-def formations() -> str:
-    """Move orders in three shapes: column, line and wedge."""
-    o = [all_land(), woods(30, 88, ((80, 100, 50), (200, 100, 60), (320, 100, 60)))]
-    groups = {"COLUMN": [(80, 54 + 20 * k) for k in range(5)],
-              "LINE": [(152 + 24 * k, 112) for k in range(5)],
-              "WEDGE": [(320, 64), (298, 84), (342, 84), (276, 104), (364, 104)]}
-    for name, pts in groups.items():
-        x = sum(p[0] for p in pts) / len(pts)
-        top = min(p[1] for p in pts)
-        o.append(line_arrow([(x, top - 10), (x, top - 40)], GOLD, 2.2, None))
-        o += [unit(px, py, "arm", CREAM, .85) for px, py in pts]
-        o.append(label(name, x, 168, 10, CREAM))
-    return "".join(o)
-
-
 PLANS = {"surigao": surigao, "arsenal": arsenal, "bastogne": bastogne, "dday": dday, "kursk": kursk,
          "sickle": sickle, "hurtgen": hurtgen, "britain": britain, "atlantic-wall": atlantic_wall, "convoy": convoy,
-         "tunny": tunny, "camp-show": camp_show, "fortitude": fortitude, "order-of-battle": order_of_battle,
-         "last-stand": last_stand, "map-sheets": map_sheets, "battle-line": battle_line,
-         "panzer-reserve": panzer_reserve, "formations": formations}
+         "tunny": tunny, "camp-show": camp_show, "fortitude": fortitude}
