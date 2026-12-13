@@ -20,12 +20,13 @@
 2. Tick the mods you want and press **Install**. The Launcher checks every file before it adds it.
 3. Play. Cheats and test tools are never installed unless you pick them.
 
-Or press **Download** on any mod below and drop the `.rusemod` file on the Launcher's window.
+Or press **Download** on any mod below and drop the `.rdepot` file on the Launcher's window.
 
 <details>
 <summary>How the mods on this list were checked</summary>
 
-The original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
+For release 1.0 of the apps every package was remade in the new `.rdepot` form and compared with its old file.
+Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
 (1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
 Formations was built with no errors and played in skirmish here. M1 Abrams was built with no errors here, and its unit
 and model were played in skirmish (its test build).
@@ -52,7 +53,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 ## Made a mod? Add it here
 
-1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod. Up to 25 MB, drag the `.zip` into the form. Bigger than that, see [Sending a mod bigger than 25 MB](#sending-a-mod-bigger-than-25-mb) below. (Made with RUSE Mod Manager? Open the form yourself and attach your `.rmod` in a `.zip`.)
+1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod. Up to 25 MB, drag the `.zip` into the form. Bigger than that, see [Sending a mod bigger than 25 MB](#sending-a-mod-bigger-than-25-mb) below. (An older `.rmod` mod? Open the form yourself and attach it in a `.zip`.)
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 

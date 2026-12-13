@@ -5,8 +5,7 @@ the rules. They're here to keep players' PCs, games and Steam accounts safe, and
 
 ## Welcome
 
-Units and balance, maps, Operations and missions, game modes, AI, sound, looks and text: made with RUSE Studio, with
-RUSE Mod Manager, or both.
+Units and balance, maps, Operations and missions, game modes, AI, sound, looks and text: made with RUSE Studio.
 
 ## Not on the list
 
