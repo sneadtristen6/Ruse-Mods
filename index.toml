@@ -767,6 +767,12 @@ size = 225555
 sha256 = "c44c8844d1a114d759afce7185e9f16ab50580e579c87ccc2c91b3cc68bf49a5"
 game_build = "24670294"
 tags = ["operations"]
+known_issues = ["campaign-chapters-stop"]
+
+[[mod.advisories]]
+affected = "=1.0.0"
+message = "Campaign chapters can stop when Pinnacle Map Pack 1.0.0 replaces their layouts. Launcher 1.0.2.3 restores the campaign layouts and keeps the custom maps in Battles."
+fixed_launcher = "1.0.2.3"
 
 [[mod]]
 id = "sand-box-v1"
