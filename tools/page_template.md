@@ -28,9 +28,8 @@ Or press **Download** on any mod below and drop the `.rdepot` file on the Launch
 For release 1.0 of the apps every package was remade in the new `.rdepot` form and compared with its old file.
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
 (1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
-Formations was built with no errors and played in skirmish here. M1 Abrams was built with no errors here, and its unit
-and model were played in skirmish (its test build). R.U.S.E. Reforged was built with no errors and played in skirmish
-here against the computer, alone and beside Pinnacle Map Pack (as 1.0.2; 1.0.3 changes only its wording).
+Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged was built with no errors and played
+in skirmish here against the computer, alone and beside Pinnacle Map Pack (as 1.0.2; 1.0.3 changes only its wording).
 
 </details>
 
@@ -93,5 +92,4 @@ process or email sneadtristen6@gmail.com; we answer within 7 days.
 This list is live: the Launcher reads it from here, so a mod added here shows up without updating the Launcher.
 
 **Credits for models in these mods:** the R.U.S.E. Field Manual's KV-2 is "KV-2" by mamont nikita
-(downloadfree3d.com), as nickgit credits it. The M1 Abrams is "Tank Abrams" by ags, from
-[downloadfree3d.com](https://downloadfree3d.com/3d-models/vehicles/tank/tank-abrams/).
+(downloadfree3d.com), as nickgit credits it.

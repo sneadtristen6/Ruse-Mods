@@ -2,7 +2,7 @@
      Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 78 mods for RUSE Launcher">
+  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 77 mods for RUSE Launcher">
 </p>
 
 <p align="center">
@@ -28,9 +28,8 @@ Or press **Download** on any mod below and drop the `.rdepot` file on the Launch
 For release 1.0 of the apps every package was remade in the new `.rdepot` form and compared with its old file.
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
 (1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
-Formations was built with no errors and played in skirmish here. M1 Abrams was built with no errors here, and its unit
-and model were played in skirmish (its test build). R.U.S.E. Reforged was built with no errors and played in skirmish
-here against the computer, alone and beside Pinnacle Map Pack (as 1.0.2; 1.0.3 changes only its wording).
+Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged was built with no errors and played
+in skirmish here against the computer, alone and beside Pinnacle Map Pack (as 1.0.2; 1.0.3 changes only its wording).
 
 </details>
 
@@ -55,11 +54,11 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 ## Find a mod
 
-**78 mods in 12 sections.** Click a section to jump to it.
+**77 mods in 12 sections.** Click a section to jump to it.
 
 <table>
 <tr>
-<td><a href="#new-units"><img src="assets/tile-new-units.svg" width="290" alt="New units and big overhauls: 9 mods"></a></td>
+<td><a href="#new-units"><img src="assets/tile-new-units.svg" width="290" alt="New units and big overhauls: 8 mods"></a></td>
 <td><a href="#game-modes"><img src="assets/tile-game-modes.svg" width="290" alt="Game modes and challenges: 6 mods"></a></td>
 <td><a href="#operations"><img src="assets/tile-operations.svg" width="290" alt="Operations, campaigns and maps: 7 mods"></a></td>
 </tr>
@@ -86,12 +85,11 @@ Not sure where to start? Try one of these. Click a card to download it.
 |:-:|:--|:--|:--|
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Reforged 1.0.3**](#mod-r-u-s-e-reforged)<br><sub>by Valeria Cinderclaws</sub> | Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Field Manual 1.1.3**](#mod-r-u-s-e-field-manual-v1)<br><sub>by nickgit</sub> | 1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
-| <img src="assets/new.svg" height="24" alt="New"> | [**M1 Abrams 1.0.0**](#mod-m1-abrams)<br><sub>by sneadtristen6, Claude</sub> | A modern US tank with a 3D model of its own, the first model brought in with RUSE Studio's Import model. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**Formations 0.3.0**](#mod-formations)<br><sub>by sneadtristen6, Claude</sub> | Pick a shape for your move orders with the number keys. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 
 <a id="new-units"></a>
 
-<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 9 mods. Arsenal of Democracy · 1940">
+<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 8 mods. Arsenal of Democracy · 1940">
 
 New tanks and ships, and mods that rebalance the whole game. A good place to start.
 
@@ -99,7 +97,6 @@ New tanks and ships, and mods that rebalance the whole game. A good place to sta
 |:--|:--|:-:|
 | <a id="mod-r-u-s-e-reforged"></a>**R.U.S.E. Reforged** <img src="assets/new.svg" height="20" alt="New"><br><sub>by Valeria Cinderclaws · 1.0.3</sub> | Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Reforged">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot)<br><sub>7 KB</sub> |
 | <a id="mod-r-u-s-e-field-manual-v1"></a>**R.U.S.E. Field Manual** <img src="assets/new.svg" height="20" alt="New"><br><sub>by nickgit · 1.1.3</sub> | 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Field Manual">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.3.rdepot)<br><sub>16.9 MB</sub> |
-| <a id="mod-m1-abrams"></a>**M1 Abrams** <img src="assets/new.svg" height="20" alt="New"><br><sub>by sneadtristen6, Claude · 1.0.0</sub> | A modern US tank with a 3D model of its own, built at the Armor Base beside the Sherman. Needs RUSE Launcher 0.4.6 or later. | [<img src="assets/get.svg" height="30" alt="Download M1 Abrams">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/m1-abrams-1.0.0.rdepot)<br><sub>2.1 MB</sub> |
 | <a id="mod-navy-mod"></a>**Navy Mod**<br><sub>by DomesticNukes · 2.3.2</sub> | A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land. | [<img src="assets/get.svg" height="30" alt="Download Navy Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/navy-mod-2.3.2.rdepot)<br><sub>265 KB</sub> |
 | <a id="mod-balance-overhaul-mod-v1"></a>**Balance Overhaul Mod**<br><sub>by Tipsy3000 · 1.0.0</sub> | Tipsy3000's rebalance of the whole game, over a month in the making. | [<img src="assets/get.svg" height="30" alt="Download Balance Overhaul Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balance-overhaul-mod-v1-1.0.0.rdepot)<br><sub>21 KB</sub> |
 | <a id="mod-balanced-realism-mod-v1"></a>**Balanced Realism Mod**<br><sub>by LosPenetratus · 1.0.0</sub> | Prices and build times from the real units' costs, balanced so the smaller nations can still win. | [<img src="assets/get.svg" height="30" alt="Download Balanced Realism Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balanced-realism-mod-v1-1.0.0.rdepot)<br><sub>209 KB</sub> |
@@ -341,5 +338,4 @@ process or email sneadtristen6@gmail.com; we answer within 7 days.
 This list is live: the Launcher reads it from here, so a mod added here shows up without updating the Launcher.
 
 **Credits for models in these mods:** the R.U.S.E. Field Manual's KV-2 is "KV-2" by mamont nikita
-(downloadfree3d.com), as nickgit credits it. The M1 Abrams is "Tank Abrams" by ags, from
-[downloadfree3d.com](https://downloadfree3d.com/3d-models/vehicles/tank/tank-abrams/).
+(downloadfree3d.com), as nickgit credits it.

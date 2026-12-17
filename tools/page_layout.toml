@@ -16,7 +16,6 @@ picks = [
 new = [
   ["r-u-s-e-reforged", "Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too."],
-  ["m1-abrams", "A modern US tank with a 3D model of its own, the first model brought in with RUSE Studio's Import model."],
   ["formations", "Pick a shape for your move orders with the number keys."],
 ]
 
@@ -27,7 +26,7 @@ tile = "Tanks, ships, whole-game rebalances"
 lead = "New tanks and ships, and mods that rebalance the whole game. A good place to start."
 event = "Arsenal of Democracy · 1940"
 fact = "29 December 1940: Roosevelt calls America \"the great arsenal of democracy\"."
-mods = ["r-u-s-e-reforged", "r-u-s-e-field-manual-v1", "m1-abrams", "navy-mod", "balance-overhaul-mod-v1",
+mods = ["r-u-s-e-reforged", "r-u-s-e-field-manual-v1", "navy-mod", "balance-overhaul-mod-v1",
         "balanced-realism-mod-v1", "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1"]
 
 [[section]]
@@ -140,7 +139,6 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 # One short line per mod, for players: what it does, from its own description.
 [hooks]
 "r-u-s-e-field-manual-v1" = "23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."
-"m1-abrams" = "A modern US tank with a 3D model of its own, built at the Armor Base beside the Sherman. Needs RUSE Launcher 0.4.6 or later."
 "navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
 "balance-overhaul-mod-v1" = "Tipsy3000's rebalance of the whole game, over a month in the making."
 "r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys."
