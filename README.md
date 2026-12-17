@@ -2,7 +2,7 @@
      Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 77 mods for RUSE Launcher">
+  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 75 mods for RUSE Launcher">
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 ## Find a mod
 
-**77 mods in 12 sections.** Click a section to jump to it.
+**75 mods in 12 sections.** Click a section to jump to it.
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 </tr>
 <tr>
 <td><a href="#ai"><img src="assets/tile-ai.svg" width="290" alt="The computer player: 2 mods"></a></td>
-<td><a href="#fun"><img src="assets/tile-fun.svg" width="290" alt="Sound, looks and fun: 3 mods"></a></td>
+<td><a href="#fun"><img src="assets/tile-fun.svg" width="290" alt="Looks and fun: 1 mod"></a></td>
 <td><a href="#cheats"><img src="assets/tile-cheats.svg" width="290" alt="Cheats and test tools: 12 mods"></a></td>
 </tr>
 </table>
@@ -261,15 +261,13 @@ Change how the computer plays.
 
 <a id="fun"></a>
 
-<img src="assets/head-fun.svg" width="100%" alt="Sound, looks and fun: 3 mods. USO Camp Shows · 1941">
+<img src="assets/head-fun.svg" width="100%" alt="Looks and fun: 1 mod. USO Camp Shows · 1941">
 
-Music, texts and the start-up video.
+New texts for the game's units and buildings, for fun.
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
 | <a id="mod-meme-descriptions"></a>**Meme Descriptions**<br><sub>by DomesticNukes · 1.0.0</sub> | Every unit and building gets a sarcastic nickname and a rewritten write-up. | [<img src="assets/get.svg" height="30" alt="Download Meme Descriptions">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/meme-descriptions-1.0.0.rdepot)<br><sub>20 KB</sub> |
-| <a id="mod-meme-intro"></a>**Meme Intro**<br><sub>by DomesticNukes · 1.1.0</sub> | Swaps the studio's start-up video for a meme clip. | [<img src="assets/get.svg" height="30" alt="Download Meme Intro">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/meme-intro-1.1.0.rdepot)<br><sub>1.9 MB</sub> |
-| <a id="mod-custom-music-ruse-menu-ref-1"></a>**Custom Music: ruse_menu_ref-1 -> BoomBastic**<br><sub>by DomesticNukes · 1.0.0</sub> | Replaces one of the game's music tracks with "BoomBastic". | [<img src="assets/get.svg" height="30" alt="Download Custom Music: ruse_menu_ref-1 -&gt; BoomBastic">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/custom-music-ruse-menu-ref-1-1.0.0.rdepot)<br><sub>12.8 MB</sub> |
 
 <p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>
 

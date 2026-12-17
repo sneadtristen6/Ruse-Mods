@@ -279,18 +279,6 @@ game_build = "24670294"
 tags = ["gameplay"]
 
 [[mod]]
-id = "custom-music-ruse-menu-ref-1"
-name = "Custom Music: ruse_menu_ref-1 -> BoomBastic"
-version = "1.0.0"
-author = "DomesticNukes"
-description = "Replaces the RUSE music track 'ruse_menu_ref-1' with 'BoomBastic' in full 48 kHz stereo, in the game's own sound format. Only one custom-music mod per track can be active."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/custom-music-ruse-menu-ref-1-1.0.0.rdepot"
-size = 13472865
-sha256 = "508a8c82fe1e6ddd3ce06ad1e63c7b02621d7f2219e0efe4c432244df75c6cc4"
-game_build = "24670294"
-tags = ["sound"]
-
-[[mod]]
 id = "double-speed-range"
 name = "Double Speed & Range"
 version = "1.0.0"
@@ -503,18 +491,6 @@ description = "The complete dank-meme Russopedia rewrite, all in one mod: every 
 download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/meme-descriptions-1.0.0.rdepot"
 size = 20738
 sha256 = "6b85788288edca4a2dcac1b77c49fc05be0903f9961004184774358e70abe22b"
-game_build = "24670294"
-tags = ["sound"]
-
-[[mod]]
-id = "meme-intro"
-name = "Meme Intro"
-version = "1.1.0"
-author = "DomesticNukes"
-description = "Replaces the Eugen Systems studio splash video (plays at game startup) with a custom video (vlipsy-inglourious-bastards-they-need-to-be-destroyed-i2m0dFpt.mp4), re-encoded to match the original's format (VP9/Vorbis WebM, 1280x720 @ 25fps). Audio boosted +14 dB."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/meme-intro-1.1.0.rdepot"
-size = 1973023
-sha256 = "000c6381661695bdf0a91e17674521d50e702fcc4565776cc37d0019a873f399"
 game_build = "24670294"
 tags = ["sound"]
 

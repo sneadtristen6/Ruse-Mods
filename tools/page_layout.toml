@@ -118,12 +118,12 @@ mods = ["super-aggressive-ai", "new-ai-doctrines"]
 
 [[section]]
 key = "fun"
-title = "Sound, looks and fun"
-tile = "Music, memes, the intro"
-lead = "Music, texts and the start-up video."
+title = "Looks and fun"
+tile = "Meme names for every unit"
+lead = "New texts for the game's units and buildings, for fun."
 event = "USO Camp Shows · 1941"
 fact = "1941: the USO began bringing shows and music to the troops."
-mods = ["meme-descriptions", "meme-intro", "custom-music-ruse-menu-ref-1"]
+mods = ["meme-descriptions"]
 
 [[section]]
 key = "cheats"
@@ -201,8 +201,6 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 "super-aggressive-ai" = "The computer attacks from the very start and holds nothing back, in every mode."
 "new-ai-doctrines" = "The Howitzer and Turtle doctrines become infantry only and tanks only, and the rest build infantry again."
 "meme-descriptions" = "Every unit and building gets a sarcastic nickname and a rewritten write-up."
-"meme-intro" = "Swaps the studio's start-up video for a meme clip."
-"custom-music-ruse-menu-ref-1" = "Replaces one of the game's music tracks with \"BoomBastic\"."
 "one-hp-units" = "One hit destroys anything."
 "example-cheat-economy-v1" = "$1 units and a huge economy: 9,999 to start, fast income."
 "cheat-mod-v2" = "Every unit and building costs $1 and builds at once."

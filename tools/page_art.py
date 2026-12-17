@@ -41,6 +41,11 @@ def words(font: Font, s: str, size: float, x: float, y: float, fill: str, anchor
     return f'<path d="{d}" fill="{fill}"{extra}/>'
 
 
+def mods_count(n: int) -> str:
+    """'1 mod', '8 mods': how the page and its pictures say a count."""
+    return f"{n} mod" if n == 1 else f"{n} mods"
+
+
 def fit(font: Font, s: str, size: float, width: float, spacing: float = 0) -> float:
     w = font.width(s, size, spacing)
     return size if w <= width else size * width / w
@@ -244,10 +249,10 @@ def tile(s: dict, n: int, seed: int) -> str:
     for line in lines:
         body.append(words(STENCIL, line, size, 18, y, CREAM, spacing=.5, edge=4))
         y += size + 3
-    line = f"{n} mods  ·  {s['tile']}"
+    line = f"{mods_count(n)}  ·  {s['tile']}"
     body.append(words(GILL_C, line, fit(GILL_C, line, 16, w - 36), 18, h - 16, CREAM_D, edge=2.5))
     body.append(border(w, h))
-    return svg(w, h, defs, "".join(body), f"{s['title']}: {n} mods")
+    return svg(w, h, defs, "".join(body), f"{s['title']}: {mods_count(n)}")
 
 
 def strip(s: dict, n: int, seed: int) -> str:
@@ -264,9 +269,9 @@ def strip(s: dict, n: int, seed: int) -> str:
                 f'fill="none" stroke-linecap="round"/>')
     for k, line in enumerate(wrap(TYPE, s["fact"], 13.5, 900, 2)):
         body.append(words(TYPE, line, 13.5, 30, 128 + k * 18, CREAM_D, edge=2))
-    body.append(words(GILL, f"{n} MODS", 15, w - 30, 38, CREAM, "end", 2, edge=3))
+    body.append(words(GILL, mods_count(n).upper(), 15, w - 30, 38, CREAM, "end", 2, edge=3))
     body.append(border(w, h))
-    return svg(w, h, defs, "".join(body), f"{s['title']}: {n} mods. {s['event']}. {s['fact']}")
+    return svg(w, h, defs, "".join(body), f"{s['title']}: {mods_count(n)}. {s['event']}. {s['fact']}")
 
 
 def pick_card(m: dict, reason: str, hook: str, size_text: str, seed: int) -> str:

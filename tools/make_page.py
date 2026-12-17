@@ -88,7 +88,7 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
         assets[f"tile-{s['key']}.svg"] = art.tile(s, n, 200 + 5 * k)
         assets[f"head-{s['key']}.svg"] = art.strip(s, n, 300 + 5 * k)
         tiles.append(f'<td><a href="#{s["key"]}"><img src="assets/tile-{s["key"]}.svg" width="290" '
-                     f'alt="{escape(s["title"])}: {n} mods"></a></td>')
+                     f'alt="{escape(s["title"])}: {art.mods_count(n)}"></a></td>')
     nav = "<table>\n" + "\n".join(
         "<tr>\n" + "\n".join(tiles[k:k + 3]) + "\n</tr>" for k in range(0, len(tiles), 3)) + "\n</table>"
 
@@ -111,7 +111,7 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
         parts.append(
             f'<a id="{s["key"]}"></a>\n\n'
             f'<img src="assets/head-{s["key"]}.svg" width="100%" '
-            f'alt="{escape(s["title"])}: {len(s["mods"])} mods. {escape(s["event"])}">\n\n'
+            f'alt="{escape(s["title"])}: {art.mods_count(len(s["mods"]))}. {escape(s["event"])}">\n\n'
             f'{s["lead"]}\n\n' + "\n".join(rows) +
             '\n\n<p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>\n')
 
