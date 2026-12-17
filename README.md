@@ -18,7 +18,7 @@
 
 1. Open **RUSE Launcher** and go to **Supported mods**.
 2. Tick the mods you want and press **Install**. The Launcher checks every file before it adds it.
-3. Play. Cheats and test tools are never installed unless you pick them.
+3. Play. Offline test tools are never installed unless you pick them.
 
 Or press **Download** on any mod below and drop the `.rdepot` file on the Launcher's window.
 
@@ -75,7 +75,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 <tr>
 <td><a href="#ai"><img src="assets/tile-ai.svg" width="290" alt="The computer player: 2 mods"></a></td>
 <td><a href="#fun"><img src="assets/tile-fun.svg" width="290" alt="Looks and fun: 1 mod"></a></td>
-<td><a href="#cheats"><img src="assets/tile-cheats.svg" width="290" alt="Cheats and test tools: 12 mods"></a></td>
+<td><a href="#offline-test-tools"><img src="assets/tile-offline-test-tools.svg" width="290" alt="Offline test tools: 12 mods"></a></td>
 </tr>
 </table>
 
@@ -271,9 +271,9 @@ New texts for the game's units and buildings, for fun.
 
 <p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>
 
-<a id="cheats"></a>
+<a id="offline-test-tools"></a><a id="cheats"></a>
 
-<img src="assets/head-cheats.svg" width="100%" alt="Cheats and test tools: 12 mods. Operation Fortitude · 1944">
+<img src="assets/head-offline-test-tools.svg" width="100%" alt="Offline test tools: 12 mods. Operation Fortitude · 1944">
 
 Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build.
 
@@ -301,7 +301,7 @@ Never installed unless you pick them. In multiplayer and co-op, a game built wit
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 
-What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
+What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, offline test tools only in their own group, and credit for everyone whose work is in it.
 
 ### Sending a mod bigger than 25 MB
 

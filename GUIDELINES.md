@@ -20,9 +20,9 @@ Units and balance, maps, Operations and missions, game modes, AI, sound, looks a
    listing the mod. Its entry says it changes a script.
 4. **Anything that touches Steam accounts,** game ownership, achievements or leaderboards, or that tries to get around
    them.
-5. **Cheating against other players.** Cheats and test tools are fine for playing offline and testing; in multiplayer
-   and co-op, a game built with them plays only with players who have the same build. They go in their own group,
-   tagged as cheats, and are never installed unless a player picks them.
+5. **Cheating against other players.** Offline test tools ($1 units, the whole map in sight and the like) are fine for
+   playing offline and testing; in multiplayer and co-op, a game built with them plays only with players who have the
+   same build. They go in their own group, Offline test tools, and are never installed unless a player picks them.
 6. **Other people's work without permission.** Name everyone whose models, pictures, sounds, music, maps or code are in
    your mod, and only include what their licence or their OK allows.
 7. **Hateful content,** or anything meant to harass people, or that breaks the law.

@@ -33,6 +33,18 @@ class PageTest(unittest.TestCase):
         for m in self.mods:
             self.assertIn(f"]({m['download']})", readme, m["id"])
 
+    def test_a_renamed_section_keeps_its_old_place(self):
+        readme = (mp.ROOT / "README.md").read_text(encoding="utf-8")
+        for s in self.layout["section"]:
+            for k in [s["key"], *s.get("old_keys", [])]:
+                self.assertIn(f'<a id="{k}"></a>', readme, s["key"])
+
+    def test_a_place_name_used_twice_is_named(self):
+        layout = dict(self.layout, section=[dict(s) for s in self.layout["section"]])
+        layout["section"][0]["old_keys"] = [layout["section"][1]["key"]]
+        found = mp.problems(self.mods, layout)
+        self.assertTrue(any(f"`{layout['section'][1]['key']}` is used by two sections" in p for p in found), found)
+
     def test_sizes(self):
         self.assertEqual(mp.size_text(1091), "1 KB")
         self.assertEqual(mp.size_text(19422649), "18.5 MB")

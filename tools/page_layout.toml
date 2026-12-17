@@ -1,6 +1,8 @@
 # How the mod list's page (README.md) is laid out. tools/make_page.py reads this with index.toml and writes the
 # README and the pictures in assets/. Every mod in index.toml must be in exactly one section, with a hook: the test
 # (tools/test_make_page.py) says which one is missing. To add a mod: put its id in a section and write its hook.
+# A section's key is its place on the page (README.md#<key>); when a key changes, put the old one in old_keys so
+# links made to it still work.
 
 # The picks shown big at the top: (id, why it's a good first try). At most 6.
 picks = [
@@ -126,8 +128,9 @@ fact = "1941: the USO began bringing shows and music to the troops."
 mods = ["meme-descriptions"]
 
 [[section]]
-key = "cheats"
-title = "Cheats and test tools"
+key = "offline-test-tools"
+old_keys = ["cheats"]  # the section's place name before 2026-12-17: links to ...#cheats still land here
+title = "Offline test tools"
 tile = "Offline fun and testing"
 lead = "Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build."
 event = "Operation Fortitude · 1944"

@@ -18,7 +18,7 @@
 
 1. Open **RUSE Launcher** and go to **Supported mods**.
 2. Tick the mods you want and press **Install**. The Launcher checks every file before it adds it.
-3. Play. Cheats and test tools are never installed unless you pick them.
+3. Play. Offline test tools are never installed unless you pick them.
 
 Or press **Download** on any mod below and drop the `.rdepot` file on the Launcher's window.
 
@@ -57,7 +57,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 
-What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, cheats only in their own group, and credit for everyone whose work is in it.
+What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, offline test tools only in their own group, and credit for everyone whose work is in it.
 
 ### Sending a mod bigger than 25 MB
 

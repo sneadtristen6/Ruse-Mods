@@ -30,6 +30,9 @@ def problems(mods: list[dict], layout: dict) -> list[str]:
     """Everything that would make the page wrong: each mod in exactly one section, with a hook; no unknown ids."""
     ids = {m["id"] for m in mods}
     out, seen = [], {}
+    places = [k for s in layout["section"] for k in [s.get("key"), *s.get("old_keys", [])]]
+    for k in sorted({k for k in places if places.count(k) > 1}):
+        out.append(f"the place name `{k}` is used by two sections (a key or an old_keys entry)")
     for s in layout["section"]:
         for key in ("key", "title", "tile", "lead", "event", "fact"):
             if key not in s:
@@ -108,8 +111,10 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
             rows.append(f'| <a id="mod-{i}"></a>**{m["name"]}**{mark}<br><sub>by {m["author"]} · {m["version"]}</sub> | {hooks[i]} | '
                         f'[<img src="assets/get.svg" height="30" alt="Download {escape(m["name"])}">]'
                         f'({m["download"]})<br><sub>{size_text(m["size"])}</sub> |')
+        # a section that was renamed keeps its old place names too, so links made to them still land on it
+        anchors = "".join(f'<a id="{k}"></a>' for k in [s["key"], *s.get("old_keys", [])])
         parts.append(
-            f'<a id="{s["key"]}"></a>\n\n'
+            f'{anchors}\n\n'
             f'<img src="assets/head-{s["key"]}.svg" width="100%" '
             f'alt="{escape(s["title"])}: {art.mods_count(len(s["mods"]))}. {escape(s["event"])}">\n\n'
             f'{s["lead"]}\n\n' + "\n".join(rows) +
