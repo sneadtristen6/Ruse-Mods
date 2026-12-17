@@ -2,7 +2,7 @@
      Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 77 mods for RUSE Launcher">
+  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 78 mods for RUSE Launcher">
 </p>
 
 <p align="center">
@@ -54,11 +54,11 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 ## Find a mod
 
-**77 mods in 12 sections.** Click a section to jump to it.
+**78 mods in 12 sections.** Click a section to jump to it.
 
 <table>
 <tr>
-<td><a href="#new-units"><img src="assets/tile-new-units.svg" width="290" alt="New units and big overhauls: 8 mods"></a></td>
+<td><a href="#new-units"><img src="assets/tile-new-units.svg" width="290" alt="New units and big overhauls: 9 mods"></a></td>
 <td><a href="#game-modes"><img src="assets/tile-game-modes.svg" width="290" alt="Game modes and challenges: 6 mods"></a></td>
 <td><a href="#operations"><img src="assets/tile-operations.svg" width="290" alt="Operations, campaigns and maps: 7 mods"></a></td>
 </tr>
@@ -83,13 +83,14 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 | | Mod | What's new | |
 |:-:|:--|:--|:--|
+| <img src="assets/new.svg" height="24" alt="New"> | **R.U.S.E. Reforged 1.0.3**<br><sub>by Valeria Cinderclaws</sub> | Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | **R.U.S.E. Field Manual 1.1.3**<br><sub>by nickgit</sub> | 1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | **M1 Abrams 1.0.0**<br><sub>by sneadtristen6, Claude</sub> | A modern US tank with a 3D model of its own, the first model brought in with RUSE Studio's Import model. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | **Formations 0.3.0**<br><sub>by sneadtristen6, Claude</sub> | Pick a shape for your move orders with the number keys. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 
 <a id="new-units"></a>
 
-<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 8 mods. Arsenal of Democracy · 1940">
+<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 9 mods. Arsenal of Democracy · 1940">
 
 New tanks and ships, and mods that rebalance the whole game. A good place to start.
 
@@ -103,6 +104,7 @@ New tanks and ships, and mods that rebalance the whole game. A good place to sta
 | **Realistic Ground War**<br><sub>by lclmopar426 · 1.35.0</sub> | Nearly every ground unit, building and defence re-statted from real-world figures. | [<img src="assets/get.svg" height="30" alt="Download Realistic Ground War">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/realistic-ground-war-v1-1.35.0.rdepot)<br><sub>14 KB</sub> |
 | **RSCBM2**<br><sub>by SuperCrumpets · 1.0.1</sub> | Balance changes across ruses, the economy, recon, health and more. | [<img src="assets/get.svg" height="30" alt="Download RSCBM2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rscbm2-v1-1.0.1.rdepot)<br><sub>27 KB</sub> |
 | **RCRBM 2**<br><sub>by CHANDAWG2007 · 1.0.1</sub> | CHANDAWG2007's realistic balance mod. In his words: "Find out for yourself." | [<img src="assets/get.svg" height="30" alt="Download RCRBM 2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rcrbm-2-v1-1.0.1.rdepot)<br><sub>17 KB</sub> |
+| **R.U.S.E. Reforged** <img src="assets/new.svg" height="20" alt="New"><br><sub>by Valeria Cinderclaws · 1.0.3</sub> | Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Reforged">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot)<br><sub>7 KB</sub> |
 
 <p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>
 

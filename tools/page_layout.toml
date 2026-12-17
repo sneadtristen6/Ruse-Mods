@@ -14,6 +14,7 @@ picks = [
 
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
+  ["r-u-s-e-reforged", "Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too."],
   ["m1-abrams", "A modern US tank with a 3D model of its own, the first model brought in with RUSE Studio's Import model."],
   ["formations", "Pick a shape for your move orders with the number keys."],
@@ -27,7 +28,7 @@ lead = "New tanks and ships, and mods that rebalance the whole game. A good plac
 event = "Arsenal of Democracy · 1940"
 fact = "29 December 1940: Roosevelt calls America \"the great arsenal of democracy\"."
 mods = ["r-u-s-e-field-manual-v1", "m1-abrams", "navy-mod", "balance-overhaul-mod-v1", "balanced-realism-mod-v1",
-        "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1"]
+        "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1", "r-u-s-e-reforged"]
 
 [[section]]
 key = "game-modes"
@@ -142,6 +143,7 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 "m1-abrams" = "A modern US tank with a 3D model of its own, built at the Armor Base beside the Sherman. Needs RUSE Launcher 0.4.6 or later."
 "navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
 "balance-overhaul-mod-v1" = "Tipsy3000's rebalance of the whole game, over a month in the making."
+"r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys."
 "balanced-realism-mod-v1" = "Prices and build times from the real units' costs, balanced so the smaller nations can still win."
 "realistic-ground-war-v1" = "Nearly every ground unit, building and defence re-statted from real-world figures."
 "rscbm2-v1" = "Balance changes across ruses, the economy, recon, health and more."
