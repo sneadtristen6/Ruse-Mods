@@ -39,7 +39,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 <table>
 <tr>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.3.rdepot"><img src="assets/pick-r-u-s-e-field-manual-v1.svg" width="420" alt="R.U.S.E. Field Manual by nickgit: 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."></a></td>
+<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.4.rdepot"><img src="assets/pick-r-u-s-e-field-manual-v1.svg" width="420" alt="R.U.S.E. Field Manual by nickgit: 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."></a></td>
 <td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/zombie-mode-v3-3.0.0.rdepot"><img src="assets/pick-zombie-mode-v3.svg" width="420" alt="Zombie Mode by Prolution: Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."></a></td>
 </tr>
 <tr>
@@ -84,7 +84,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 | | Mod | What's new | |
 |:-:|:--|:--|:--|
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Reforged 1.0.3**](#mod-r-u-s-e-reforged)<br><sub>by Valeria Cinderclaws</sub> | Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
-| <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Field Manual 1.1.3**](#mod-r-u-s-e-field-manual-v1)<br><sub>by nickgit</sub> | 1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
+| <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Field Manual 1.1.4**](#mod-r-u-s-e-field-manual-v1)<br><sub>by nickgit</sub> | 1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**Formations 0.3.0**](#mod-formations)<br><sub>by sneadtristen6, Claude</sub> | Pick a shape for your move orders with the number keys. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 
 <a id="new-units"></a>
@@ -96,7 +96,7 @@ New tanks and ships, and mods that rebalance the whole game. A good place to sta
 | Mod | What it does | Get it |
 |:--|:--|:-:|
 | <a id="mod-r-u-s-e-reforged"></a>**R.U.S.E. Reforged** <img src="assets/new.svg" height="20" alt="New"><br><sub>by Valeria Cinderclaws · 1.0.3</sub> | Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Reforged">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot)<br><sub>7 KB</sub> |
-| <a id="mod-r-u-s-e-field-manual-v1"></a>**R.U.S.E. Field Manual** <img src="assets/new.svg" height="20" alt="New"><br><sub>by nickgit · 1.1.3</sub> | 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Field Manual">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.3.rdepot)<br><sub>16.9 MB</sub> |
+| <a id="mod-r-u-s-e-field-manual-v1"></a>**R.U.S.E. Field Manual** <img src="assets/new.svg" height="20" alt="New"><br><sub>by nickgit · 1.1.4</sub> | 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Field Manual">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.4.rdepot)<br><sub>16.8 MB</sub> |
 | <a id="mod-navy-mod"></a>**Navy Mod**<br><sub>by DomesticNukes · 2.3.2</sub> | A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land. | [<img src="assets/get.svg" height="30" alt="Download Navy Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/navy-mod-2.3.2.rdepot)<br><sub>265 KB</sub> |
 | <a id="mod-balance-overhaul-mod-v1"></a>**Balance Overhaul Mod**<br><sub>by Tipsy3000 · 1.0.0</sub> | Tipsy3000's rebalance of the whole game, over a month in the making. | [<img src="assets/get.svg" height="30" alt="Download Balance Overhaul Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balance-overhaul-mod-v1-1.0.0.rdepot)<br><sub>21 KB</sub> |
 | <a id="mod-balanced-realism-mod-v1"></a>**Balanced Realism Mod**<br><sub>by LosPenetratus · 1.0.0</sub> | Prices and build times from the real units' costs, balanced so the smaller nations can still win. | [<img src="assets/get.svg" height="30" alt="Download Balanced Realism Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balanced-realism-mod-v1-1.0.0.rdepot)<br><sub>209 KB</sub> |

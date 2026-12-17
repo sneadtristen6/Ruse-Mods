@@ -15,7 +15,7 @@ picks = [
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
   ["r-u-s-e-reforged", "Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps."],
-  ["r-u-s-e-field-manual-v1", "1.1.3: the KV-1 no longer shows up for every nation, and no anti-tank guns in 1939 without an anti-tank base. Holds 1.1.1's crash fix too."],
+  ["r-u-s-e-field-manual-v1", "1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on."],
   ["formations", "Pick a shape for your move orders with the number keys."],
 ]
 
