@@ -27,8 +27,8 @@ tile = "Tanks, ships, whole-game rebalances"
 lead = "New tanks and ships, and mods that rebalance the whole game. A good place to start."
 event = "Arsenal of Democracy · 1940"
 fact = "29 December 1940: Roosevelt calls America \"the great arsenal of democracy\"."
-mods = ["r-u-s-e-field-manual-v1", "m1-abrams", "navy-mod", "balance-overhaul-mod-v1", "balanced-realism-mod-v1",
-        "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1", "r-u-s-e-reforged"]
+mods = ["r-u-s-e-reforged", "r-u-s-e-field-manual-v1", "m1-abrams", "navy-mod", "balance-overhaul-mod-v1",
+        "balanced-realism-mod-v1", "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1"]
 
 [[section]]
 key = "game-modes"

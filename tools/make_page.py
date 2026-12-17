@@ -95,7 +95,7 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
     new_rows = ["| | Mod | What's new | |", "|:-:|:--|:--|:--|"]
     for i, line in layout.get("new", []):
         m = by_id[i]
-        new_rows.append(f'| <img src="assets/new.svg" height="24" alt="New"> | **{m["name"]} {m["version"]}**<br>'
+        new_rows.append(f'| <img src="assets/new.svg" height="24" alt="New"> | [**{m["name"]} {m["version"]}**](#mod-{i})<br>'
                         f'<sub>by {m["author"]}</sub> | {line} | [Release notes]({release_page(m)}) |')
 
     parts = []
@@ -104,7 +104,8 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
         for i in s["mods"]:
             m = by_id[i]
             mark = ' <img src="assets/new.svg" height="20" alt="New">' if i in new_ids else ""
-            rows.append(f'| **{m["name"]}**{mark}<br><sub>by {m["author"]} · {m["version"]}</sub> | {hooks[i]} | '
+            # each mod has a place of its own on the page, so a link can point at one mod: ...Ruse-Mods#mod-<its id>
+            rows.append(f'| <a id="mod-{i}"></a>**{m["name"]}**{mark}<br><sub>by {m["author"]} · {m["version"]}</sub> | {hooks[i]} | '
                         f'[<img src="assets/get.svg" height="30" alt="Download {escape(m["name"])}">]'
                         f'({m["download"]})<br><sub>{size_text(m["size"])}</sub> |')
         parts.append(

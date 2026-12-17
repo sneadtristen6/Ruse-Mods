@@ -1,6 +1,20 @@
 format = 1
 
 [[mod]]
+id = "r-u-s-e-reforged"
+name = "R.U.S.E. Reforged"
+version = "1.0.3"
+author = "Valeria Cinderclaws"
+description = "Changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Valeria's New Update Test version (the file of 2026-12-09), put into the RUSE Studio's form for game build 24670294."
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot"
+size = 7078
+sha256 = "167fa9faec2ff3289c6d70373821613a6db9c6ce0ab770175085799b41d95c87"
+game_build = "24670294"
+fingerprint = "YARG-6BHH"
+made_with = "RUSE Studio 1.0.2.4"
+tags = ["gameplay"]
+
+[[mod]]
 id = "0-5x-admin-cost-income-v1"
 name = "0.5x Admin Cost/Income"
 version = "1.0.0"
@@ -930,17 +944,3 @@ size = 2233402
 sha256 = "ea92ab971a802acb46c3912e89dca50b0f4e0bedcc884583c2ce31560bd91a3c"
 game_build = "24670294"
 tags = ["units"]
-
-[[mod]]
-id = "r-u-s-e-reforged"
-name = "R.U.S.E. Reforged"
-version = "1.0.3"
-author = "Valeria Cinderclaws"
-description = "Changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Valeria's New Update Test version (the file of 2026-12-09), put into the RUSE Studio's form for game build 24670294."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot"
-size = 7078
-sha256 = "167fa9faec2ff3289c6d70373821613a6db9c6ce0ab770175085799b41d95c87"
-game_build = "24670294"
-fingerprint = "YARG-6BHH"
-made_with = "RUSE Studio 1.0.2.4"
-tags = ["gameplay"]
