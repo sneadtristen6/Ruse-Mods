@@ -295,6 +295,16 @@ Never installed unless you pick them. In multiplayer and co-op, a game built wit
 <p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>
 
 
+## The mods are on Nexus too
+
+I put the mods from this list up on [Nexus Mods](https://www.nexusmods.com/games/ruse), so they're easier to find.
+
+I didn't make these mods, except Formations. I run the R.U.S.E. 2.0 Project and I only posted them. Each one is its
+maker's own independent work, and every page says who made it.
+
+Is one of them yours, and would you rather have it on Nexus yourself? DM me on Nexus, I'm
+[Xul6x3](https://www.nexusmods.com/profile/Xul6x3). I'll happily take my page down and change everything over for you.
+
 ## Made a mod? Add it here
 
 1. In RUSE Studio, export your mod, then press **Publish**: it opens the **[Add my mod](https://github.com/sneadtristen6/Ruse-Mods/issues/new?template=add-mod.yml)** form filled in, and saves a `.zip` of your mod. Up to 25 MB, drag the `.zip` into the form. Bigger than that, see [Sending a mod bigger than 25 MB](#sending-a-mod-bigger-than-25-mb) below. (An older `.rmod` mod? Open the form yourself and attach it in a `.zip`.)
