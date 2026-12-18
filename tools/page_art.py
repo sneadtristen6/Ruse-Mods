@@ -230,7 +230,7 @@ def banner(n_mods: int, n_sections: int, plan_body: str) -> str:
                 f'fill="none" stroke-linecap="round"/>')
     body.append(words(GILL, f"{n_mods} MODS  ·  {n_sections} SECTIONS  ·  FREE", 24, x, 372, GOLD, spacing=2,
                       edge=3))
-    body.append(words(GILL, "PICK ONE, PRESS INSTALL IN RUSE LAUNCHER, PLAY", 17, x, 404, CREAM_D, spacing=1.5,
+    body.append(words(GILL, "TICK IT IN RUSE LAUNCHER, PRESS PLAY", 17, x, 404, CREAM_D, spacing=1.5,
                       edge=3))
     body.append(label("CROSSING THE T  ·  SURIGAO STRAIT, 25 OCTOBER 1944", w - 36, h - 24, 12, BRASS, "end"))
     body.append(border(w, h))
