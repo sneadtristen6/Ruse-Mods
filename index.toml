@@ -3,15 +3,15 @@ format = 1
 [[mod]]
 id = "r-u-s-e-reforged"
 name = "R.U.S.E. Reforged"
-version = "1.0.3"
+version = "1.1.0"
 author = "Valeria Cinderclaws"
-description = "Changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Valeria's New Update Test version (the file of 2026-12-09), put into the RUSE Studio's form for game build 24670294."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.0.3.rdepot"
-size = 7078
-sha256 = "167fa9faec2ff3289c6d70373821613a6db9c6ce0ab770175085799b41d95c87"
+description = "Valeria Cinderclaws' rebalance: changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Adds seven new units, among them an M18 Hellcat; 19 units are bought from the start instead of researched; atomic units are no longer offered in Nuclear mode. Add Pinnacle Map Pack beside it for its maps."
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.1.0.rdepot"
+size = 462995
+sha256 = "d1b8d9066ea14a9d0dd82938061f3f147838ec3ef70f34253d92848913c3fdc2"
 game_build = "24670294"
-fingerprint = "YARG-6BHH"
-made_with = "RUSE Studio 1.0.2.4"
+fingerprint = "ZAD5-0AAP"
+made_with = "RUSE Studio 1.0.2.5"
 tags = ["gameplay"]
 
 [[mod]]

@@ -28,8 +28,8 @@ Or press **Download** on any mod below and drop the `.rdepot` file on the Launch
 For release 1.0 of the apps every package was remade in the new `.rdepot` form and compared with its old file.
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
 (1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
-Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged was built with no errors and played
-in skirmish here against the computer, alone and beside Pinnacle Map Pack (as 1.0.2; 1.0.3 changes only its wording).
+Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.1.0 was built with no errors
+here, alone and beside Pinnacle Map Pack, but not yet played (1.0.2 was played in skirmish here against the computer).
 
 </details>
 

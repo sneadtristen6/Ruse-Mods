@@ -16,7 +16,7 @@ picks = [
 
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
-  ["r-u-s-e-reforged", "Valeria Cinderclaws' rebalance, now in RUSE Studio's own form. Add Pinnacle Map Pack beside it for the maps."],
+  ["r-u-s-e-reforged", "1.1.0: seven new units (an M18 Hellcat among them), 19 units bought without research, no atomic units in Nuclear mode. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on."],
   ["formations", "Pick a shape for your move orders with the number keys."],
 ]
@@ -144,7 +144,7 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 "r-u-s-e-field-manual-v1" = "23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."
 "navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
 "balance-overhaul-mod-v1" = "Tipsy3000's rebalance of the whole game, over a month in the making."
-"r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys."
+"r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list."
 "balanced-realism-mod-v1" = "Prices and build times from the real units' costs, balanced so the smaller nations can still win."
 "realistic-ground-war-v1" = "Nearly every ground unit, building and defence re-statted from real-world figures."
 "rscbm2-v1" = "Balance changes across ruses, the economy, recon, health and more."
