@@ -2,6 +2,13 @@
      Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
 
 <p align="center">
+  <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><b>Get RUSE Launcher 1.0.2.4</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <b>To make mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><b>Get RUSE Studio 1.0.2.5</b></a>
+  <br><sub>Windows · needs R.U.S.E. on Steam · both free</sub>
+</p>
+
+<p align="center">
   <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: {{COUNT}} mods for RUSE Launcher">
 </p>
 
@@ -16,18 +23,26 @@
 
 ## How to install
 
-1. Open **RUSE Launcher** and go to **Supported mods**.
-2. Tick the mods you want and press **Install**. The Launcher checks every file before it adds it.
-3. Play. Offline test tools are never installed unless you pick them.
+1. Get **[RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe)** and open it.
+2. Every mod on this list is a row in the Launcher's **All mods**, on the right. Tick the mods you want, then press
+   **Add these to a mod set** above the list. A mod not on your PC yet downloads first, and the Launcher checks that
+   it is the mod and the version this list names.
+3. Put them in order on the left: where two mods change the same thing, the lower one wins.
+4. Pick the set and press **Play**. The Launcher builds a separate modded copy of the game and starts it; your Steam
+   game stays as it is.
 
-Or press **Download** on any mod below and drop the `.rdepot` file on the Launcher's window.
+Offline test tools are in their own group (**Test tools** in the Launcher) and come in only when you tick them.
+
+Or press **Download** on any mod below and drop the `.rdepot` file on the Launcher's window (or use **Add a mod
+file…**).
 
 <details>
 <summary>How the mods on this list were checked</summary>
 
 For release 1.0 of the apps every package was remade in the new `.rdepot` form and compared with its old file.
-Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. The R.U.S.E. Field Manual package
-(1.1.3) has passed the list's check and the Launcher's package check, but has not been built or played here.
+Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. R.U.S.E. Field Manual 1.1.4
+passed the list's check and the Launcher's package check, was built here with no errors, and was tried in the game here
+with no crash.
 Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.1.0 was built with no errors
 here, alone and beside Pinnacle Map Pack, but not yet played (1.0.2 was played in skirmish here against the computer).
 
