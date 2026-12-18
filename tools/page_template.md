@@ -57,7 +57,7 @@ Not sure where to start? Try one of these. Click a card to download it.
 2. Tell us what the mod does, what it changes, and what its code does. An automatic check reads the file (it never runs anything in it) and comments within a few minutes.
 3. We read the form, try the mod, and add it. It then shows up in every player's Launcher, with your name on it.
 
-What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, offline test tools only in their own group, and credit for everyone whose work is in it.
+What can go on the list, and what can't: **[the guidelines](GUIDELINES.md)**. In short: no programs for Windows and nothing that runs on your PC outside the game, nothing that changes the game's install, changes to the game's own scripts only when explained, offline test tools only in their own group, and only what you have the right to share.
 
 ### Sending a mod bigger than 25 MB
 
@@ -84,6 +84,10 @@ with your name as its author.
 Experienced with GitHub? A pull request that adds your entry to `index.toml` works too; we run the same check on it before merging (`python tools/check_submission.py <your mod>`).
 
 ## Copies and copyright
+
+Each mod on this list is its maker's work and its maker's responsibility: by sending it, the maker says they have the
+right to share everything in it. We host mods as they are sent and don't check where their content comes from.
+If a rights holder asks us to take something down, it is taken down.
 
 Every mod on this list is kept as a copy on R.U.S.E. 2.0's own GitHub releases, with its maker's OK, so the Launcher
 can check and install it. If you think a mod here uses your work without permission, use GitHub's own copyright

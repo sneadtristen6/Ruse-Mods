@@ -23,8 +23,11 @@ Units and balance, maps, Operations and missions, game modes, AI, sound, looks a
 5. **Cheating against other players.** Offline test tools ($1 units, the whole map in sight and the like) are fine for
    playing offline and testing; in multiplayer and co-op, a game built with them plays only with players who have the
    same build. They go in their own group, Offline test tools, and are never installed unless a player picks them.
-6. **Other people's work without permission.** Name everyone whose models, pictures, sounds, music, maps or code are in
-   your mod, and only include what their licence or their OK allows.
+6. **Anything you don't have the right to share.** A mod on this list is its maker's work and its maker's
+   responsibility. By sending a mod, you say you have the right to share everything in it: the models, pictures,
+   sounds, music, maps and code, whoever made them, and crediting their makers as their licences ask is up to you.
+   We host mods as they are sent: we check the file and try the mod (see below), not where its content comes from.
+   If a rights holder asks us to take something down, it is taken down.
 7. **Hateful content,** or anything meant to harass people, or that breaks the law.
 8. **A description that doesn't match the file.** What the form says the mod does, changes and runs has to be complete
    and true.
