@@ -1,6 +1,8 @@
 <!-- This page is made by tools/make_page.py from index.toml, tools/page_layout.toml and tools/page_template.md.
      Change those and run `python tools/make_page.py`; changes made here by hand are lost the next time. -->
 
+<h1 align="center">R.U.S.E. mods for RUSE Launcher, the free RUSE mod manager</h1>
+
 <p align="center">
   <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><b>Get RUSE Launcher 1.0.2.5</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
