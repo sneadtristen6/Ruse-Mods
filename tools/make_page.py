@@ -6,7 +6,8 @@
 The page's fixed text (how to install, adding a mod, copyright) is tools/page_template.md; {{NAME}} marks where the
 made parts go. The pictures are drawn by tools/page_art.py (the look of the Crossing The T channel and
 the R.U.S.E. 2.0 Patreon; the banner's battle plan is tools/page_plans.py), with their lettering from Windows' own
-fonts, so this runs on Windows. No mod and no section gets a drawing of its own: their cards are plain."""
+fonts, so this runs on Windows. The sections' cards are plain; each mod's picture card is assets/cards/<id>.webp,
+drawn separately to show what that mod does."""
 from __future__ import annotations
 
 import argparse

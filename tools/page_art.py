@@ -1,6 +1,7 @@
 """The mod list page's pictures, in the look of the owner's Crossing The T channel and his R.U.S.E. 2.0 Patreon: a
 navy naval chart with engraved waves, cream stencil lettering, gold and signal red. Only the banner carries a drawing
-(Surigao Strait, tools/page_plans.py); the section cards and the mods' cards are plain, with no picture made up for any.
+(Surigao Strait, tools/page_plans.py); the section cards are plain. Each mod's picture card is assets/cards/<id>.webp,
+drawn separately to show what that mod does.
 
 Everything is plain SVG drawn here; the lettering is drawn as outlines from Windows' own fonts (Stencil, Gill Sans MT,
 Courier New: tools/fontpath.py), so GitHub shows it the same everywhere. The same inputs always give the same files."""
