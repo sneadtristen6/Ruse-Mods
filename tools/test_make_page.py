@@ -33,6 +33,13 @@ class PageTest(unittest.TestCase):
         for m in self.mods:
             self.assertIn(f"]({m['download']})", readme, m["id"])
 
+    def test_every_mod_has_a_card_that_leads_to_its_entry(self):
+        readme = (mp.ROOT / "README.md").read_text(encoding="utf-8")
+        for m in self.mods:
+            self.assertTrue((mp.ROOT / "assets" / "cards" / f"{m['id']}.webp").is_file(), m["id"])
+            self.assertIn(f'<a href="#mod-{m["id"]}"><img src="assets/cards/{m["id"]}.webp"', readme, m["id"])
+            self.assertIn(f'<a id="mod-{m["id"]}"></a>', readme, m["id"])
+
     def test_a_renamed_section_keeps_its_old_place(self):
         readme = (mp.ROOT / "README.md").read_text(encoding="utf-8")
         for s in self.layout["section"]:

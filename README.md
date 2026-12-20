@@ -53,27 +53,29 @@ For release 1.0 of the apps every package was remade in the new `.rdepot` form a
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. R.U.S.E. Field Manual 1.1.4
 passed the list's check and the Launcher's package check, was built here with no errors, and was tried in the game here
 with no crash.
-Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.1.0 was built with no errors
+Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.2.0 was built with no errors
 here, alone and beside Pinnacle Map Pack, but not yet played (1.0.2 was played in skirmish here against the computer).
+
+The picture cards are drawings made for this list to show what each mod does; they are not screenshots from the game.
 
 </details>
 
 ## Try these first
 
-Not sure where to start? Try one of these. Click a card to download it.
+Not sure where to start? Try one of these. Click a card to read what the mod does; its Download button is right there.
 
 <table>
 <tr>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.4.rdepot"><img src="assets/pick-r-u-s-e-field-manual-v1.svg" width="420" alt="R.U.S.E. Field Manual by nickgit: 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."></a></td>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/zombie-mode-v3-3.0.0.rdepot"><img src="assets/pick-zombie-mode-v3.svg" width="420" alt="Zombie Mode by Prolution: Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."></a></td>
+<td align="center" valign="top"><a href="#mod-r-u-s-e-field-manual-v1"><img src="assets/cards/r-u-s-e-field-manual-v1.webp" width="400" alt="R.U.S.E. Field Manual by nickgit: 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."></a><br><sub>23 new units, one download</sub></td>
+<td align="center" valign="top"><a href="#mod-zombie-mode-v3"><img src="assets/cards/zombie-mode-v3.webp" width="400" alt="Zombie Mode by Prolution: Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."></a><br><sub>A whole new way to play</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/ruse-pinnacle-map-pack-v1-1.0.0.rdepot"><img src="assets/pick-ruse-pinnacle-map-pack-v1.svg" width="420" alt="Pinnacle Map Pack by Prolution &amp; Minibug: The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more."></a></td>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/navy-mod-2.3.2.rdepot"><img src="assets/pick-navy-mod.svg" width="420" alt="Navy Mod by DomesticNukes: A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."></a></td>
+<td align="center" valign="top"><a href="#mod-ruse-pinnacle-map-pack-v1"><img src="assets/cards/ruse-pinnacle-map-pack-v1.webp" width="400" alt="Pinnacle Map Pack by Prolution &amp; Minibug: The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more."></a><br><sub>A pack of overhauled maps</sub></td>
+<td align="center" valign="top"><a href="#mod-navy-mod"><img src="assets/cards/navy-mod.webp" width="400" alt="Navy Mod by DomesticNukes: A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."></a><br><sub>Battleships in skirmish</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/operation-fortress-europa-v1-1.0.0.rdepot"><img src="assets/pick-operation-fortress-europa-v1.svg" width="420" alt="Operation Fortress Europa by Prolution: Switch sides: hold the Atlantic Wall and drive the Allies back into the sea."></a></td>
-<td><a href="https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/formations-0.3.0.rdepot"><img src="assets/pick-formations.svg" width="420" alt="Formations by sneadtristen6, Claude: Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle."></a></td>
+<td align="center" valign="top"><a href="#mod-operation-fortress-europa-v1"><img src="assets/cards/operation-fortress-europa-v1.webp" width="400" alt="Operation Fortress Europa by Prolution: Switch sides: hold the Atlantic Wall and drive the Allies back into the sea."></a><br><sub>D-Day from the other side</sub></td>
+<td align="center" valign="top"><a href="#mod-formations"><img src="assets/cards/formations.webp" width="400" alt="Formations by sneadtristen6, Claude: Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle."></a><br><sub>Better move orders</sub></td>
 </tr>
 </table>
 
@@ -108,34 +110,64 @@ Not sure where to start? Try one of these. Click a card to download it.
 
 | | Mod | What's new | |
 |:-:|:--|:--|:--|
-| <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Reforged 1.1.0**](#mod-r-u-s-e-reforged)<br><sub>by Valeria Cinderclaws</sub> | 1.1.0: seven new units (an M18 Hellcat among them), 19 units bought without research, no atomic units in Nuclear mode. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
+| <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Reforged 1.2.0**](#mod-r-u-s-e-reforged)<br><sub>by Valeria Cinderclaws</sub> | 1.2.0, in Valeria's words, fixes unintended research and changes Italy: research cost and time are set on the Tiger, Cromwell, SU-100, Puma and others; Italy's light tanks take new places in the build list, the Autoblinda 40 costs less and the 47/32 gun reaches further. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Field Manual 1.1.4**](#mod-r-u-s-e-field-manual-v1)<br><sub>by nickgit</sub> | 1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**Formations 0.3.0**](#mod-formations)<br><sub>by sneadtristen6, Claude</sub> | Pick a shape for your move orders with the number keys. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 
 <a id="new-units"></a>
 
-<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 8 mods. Arsenal of Democracy · 1940">
+<img src="assets/head-new-units.svg" width="100%" alt="New units and big overhauls: 8 mods. New tanks and ships, and mods that rebalance the whole game. A good place to start.">
 
-New tanks and ships, and mods that rebalance the whole game. A good place to start.
+New tanks and ships, and mods that rebalance the whole game. A good place to start. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-r-u-s-e-reforged"><img src="assets/cards/r-u-s-e-reforged.webp" width="260" alt="R.U.S.E. Reforged by Valeria Cinderclaws: Valeria Cinderclaws&#x27; rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units (an M18 Hellcat among them). 1.2.0 fixes unintended research and changes Italy&#x27;s units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list."></a></td>
+<td align="center" valign="top"><a href="#mod-r-u-s-e-field-manual-v1"><img src="assets/cards/r-u-s-e-field-manual-v1.webp" width="260" alt="R.U.S.E. Field Manual by nickgit: 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."></a></td>
+<td align="center" valign="top"><a href="#mod-navy-mod"><img src="assets/cards/navy-mod.webp" width="260" alt="Navy Mod by DomesticNukes: A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-balance-overhaul-mod-v1"><img src="assets/cards/balance-overhaul-mod-v1.webp" width="260" alt="Balance Overhaul Mod by Tipsy3000: Tipsy3000&#x27;s whole-game rebalance: new prices and build times for most units, and changed speed, toughness, weapons and research times, plus the computer player&#x27;s profiles (414 changed game objects)."></a></td>
+<td align="center" valign="top"><a href="#mod-balanced-realism-mod-v1"><img src="assets/cards/balanced-realism-mod-v1.webp" width="260" alt="Balanced Realism Mod by LosPenetratus: Prices and build times from the real units&#x27; costs, balanced so the smaller nations can still win. Also reworks turning and road speeds and toughness, and changes the in-game camera heights."></a></td>
+<td align="center" valign="top"><a href="#mod-realistic-ground-war-v1"><img src="assets/cards/realistic-ground-war-v1.webp" width="260" alt="Realistic Ground War by lclmopar426: Nearly every ground unit, building and defence re-statted from real-world figures: prices, speed on and off road, toughness, and weapons&#x27; damage and range."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-rscbm2-v1"><img src="assets/cards/rscbm2-v1.webp" width="260" alt="RSCBM2 by SuperCrumpets: Balance changes, mostly to unit prices (over 100 units), plus speeds, sight ranges, build times, toughness, three ruses and 40 buildings."></a></td>
+<td align="center" valign="top"><a href="#mod-rcrbm-2-v1"><img src="assets/cards/rcrbm-2-v1.webp" width="260" alt="RCRBM 2 by CHANDAWG2007: CHANDAWG2007&#x27;s realistic balance mod: new prices, speeds, weapon ranges, damage and reload times across the game&#x27;s units. In his words: &quot;Find out for yourself.&quot;"></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
-| <a id="mod-r-u-s-e-reforged"></a>**R.U.S.E. Reforged** <img src="assets/new.svg" height="20" alt="New"><br><sub>by Valeria Cinderclaws · 1.1.0</sub> | Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Reforged">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.1.0.rdepot)<br><sub>452 KB</sub> |
+| <a id="mod-r-u-s-e-reforged"></a>**R.U.S.E. Reforged** <img src="assets/new.svg" height="20" alt="New"><br><sub>by Valeria Cinderclaws · 1.2.0</sub> | Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units (an M18 Hellcat among them). 1.2.0 fixes unintended research and changes Italy's units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Reforged">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.2.0.rdepot)<br><sub>453 KB</sub> |
 | <a id="mod-r-u-s-e-field-manual-v1"></a>**R.U.S.E. Field Manual** <img src="assets/new.svg" height="20" alt="New"><br><sub>by nickgit · 1.1.4</sub> | 23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed. | [<img src="assets/get.svg" height="30" alt="Download R.U.S.E. Field Manual">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-field-manual-v1-1.1.4.rdepot)<br><sub>16.8 MB</sub> |
 | <a id="mod-navy-mod"></a>**Navy Mod**<br><sub>by DomesticNukes · 2.3.2</sub> | A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land. | [<img src="assets/get.svg" height="30" alt="Download Navy Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/navy-mod-2.3.2.rdepot)<br><sub>265 KB</sub> |
-| <a id="mod-balance-overhaul-mod-v1"></a>**Balance Overhaul Mod**<br><sub>by Tipsy3000 · 1.0.0</sub> | Tipsy3000's rebalance of the whole game, over a month in the making. | [<img src="assets/get.svg" height="30" alt="Download Balance Overhaul Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balance-overhaul-mod-v1-1.0.0.rdepot)<br><sub>21 KB</sub> |
-| <a id="mod-balanced-realism-mod-v1"></a>**Balanced Realism Mod**<br><sub>by LosPenetratus · 1.0.0</sub> | Prices and build times from the real units' costs, balanced so the smaller nations can still win. | [<img src="assets/get.svg" height="30" alt="Download Balanced Realism Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balanced-realism-mod-v1-1.0.0.rdepot)<br><sub>209 KB</sub> |
-| <a id="mod-realistic-ground-war-v1"></a>**Realistic Ground War**<br><sub>by lclmopar426 · 1.35.0</sub> | Nearly every ground unit, building and defence re-statted from real-world figures. | [<img src="assets/get.svg" height="30" alt="Download Realistic Ground War">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/realistic-ground-war-v1-1.35.0.rdepot)<br><sub>14 KB</sub> |
-| <a id="mod-rscbm2-v1"></a>**RSCBM2**<br><sub>by SuperCrumpets · 1.0.1</sub> | Balance changes across ruses, the economy, recon, health and more. | [<img src="assets/get.svg" height="30" alt="Download RSCBM2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rscbm2-v1-1.0.1.rdepot)<br><sub>27 KB</sub> |
-| <a id="mod-rcrbm-2-v1"></a>**RCRBM 2**<br><sub>by CHANDAWG2007 · 1.0.1</sub> | CHANDAWG2007's realistic balance mod. In his words: "Find out for yourself." | [<img src="assets/get.svg" height="30" alt="Download RCRBM 2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rcrbm-2-v1-1.0.1.rdepot)<br><sub>17 KB</sub> |
+| <a id="mod-balance-overhaul-mod-v1"></a>**Balance Overhaul Mod**<br><sub>by Tipsy3000 · 1.0.0</sub> | Tipsy3000's whole-game rebalance: new prices and build times for most units, and changed speed, toughness, weapons and research times, plus the computer player's profiles (414 changed game objects). | [<img src="assets/get.svg" height="30" alt="Download Balance Overhaul Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balance-overhaul-mod-v1-1.0.0.rdepot)<br><sub>21 KB</sub> |
+| <a id="mod-balanced-realism-mod-v1"></a>**Balanced Realism Mod**<br><sub>by LosPenetratus · 1.0.0</sub> | Prices and build times from the real units' costs, balanced so the smaller nations can still win. Also reworks turning and road speeds and toughness, and changes the in-game camera heights. | [<img src="assets/get.svg" height="30" alt="Download Balanced Realism Mod">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/balanced-realism-mod-v1-1.0.0.rdepot)<br><sub>209 KB</sub> |
+| <a id="mod-realistic-ground-war-v1"></a>**Realistic Ground War**<br><sub>by lclmopar426 · 1.35.0</sub> | Nearly every ground unit, building and defence re-statted from real-world figures: prices, speed on and off road, toughness, and weapons' damage and range. | [<img src="assets/get.svg" height="30" alt="Download Realistic Ground War">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/realistic-ground-war-v1-1.35.0.rdepot)<br><sub>14 KB</sub> |
+| <a id="mod-rscbm2-v1"></a>**RSCBM2**<br><sub>by SuperCrumpets · 1.0.1</sub> | Balance changes, mostly to unit prices (over 100 units), plus speeds, sight ranges, build times, toughness, three ruses and 40 buildings. | [<img src="assets/get.svg" height="30" alt="Download RSCBM2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rscbm2-v1-1.0.1.rdepot)<br><sub>27 KB</sub> |
+| <a id="mod-rcrbm-2-v1"></a>**RCRBM 2**<br><sub>by CHANDAWG2007 · 1.0.1</sub> | CHANDAWG2007's realistic balance mod: new prices, speeds, weapon ranges, damage and reload times across the game's units. In his words: "Find out for yourself." | [<img src="assets/get.svg" height="30" alt="Download RCRBM 2">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/rcrbm-2-v1-1.0.1.rdepot)<br><sub>17 KB</sub> |
 
 <p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>
 
 <a id="game-modes"></a>
 
-<img src="assets/head-game-modes.svg" width="100%" alt="Game modes and challenges: 6 mods. The Siege of Bastogne · December 1944">
+<img src="assets/head-game-modes.svg" width="100%" alt="Game modes and challenges: 6 mods. New ways to play: survive zombies, endless waves, or a whole crowd of computer players.">
 
-New ways to play: survive zombies, endless waves, or a whole crowd of computer players.
+New ways to play: survive zombies, endless waves, or a whole crowd of computer players. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-zombie-mode-v3"><img src="assets/cards/zombie-mode-v3.webp" width="260" alt="Zombie Mode by Prolution: Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."></a></td>
+<td align="center" valign="top"><a href="#mod-endless-defence-v1"><img src="assets/cards/endless-defence-v1.webp" width="260" alt="Endless Defence by Prolution: Endless waves of harder and harder random enemies. Reach 100,000 points or die trying."></a></td>
+<td align="center" valign="top"><a href="#mod-1-vs-7-ai-v1"><img src="assets/cards/1-vs-7-ai-v1.webp" width="260" alt="1 VS 7 AI by Prolution: You against seven computer players at once."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-1-vs-15-ai-v1"><img src="assets/cards/1-vs-15-ai-v1.webp" width="260" alt="1 VS 15 AI by Prolution: You against fifteen computer players at once."></a></td>
+<td align="center" valign="top"><a href="#mod-sand-box-v1"><img src="assets/cards/sand-box-v1.webp" width="260" alt="Sand Box by Prolution: One sandbox, $10,000 and every unit to play with."></a></td>
+<td align="center" valign="top"><a href="#mod-steel-ruse-game-v1"><img src="assets/cards/steel-ruse-game-v1.webp" width="260" alt="Steel Ruse Game by Prolution: No admin buildings or supply depots, and $800 to start."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -150,9 +182,25 @@ New ways to play: survive zombies, endless waves, or a whole crowd of computer p
 
 <a id="operations"></a>
 
-<img src="assets/head-operations.svg" width="100%" alt="Operations, campaigns and maps: 7 mods. D-Day · 6 June 1944">
+<img src="assets/head-operations.svg" width="100%" alt="Operations, campaigns and maps: 7 mods. New maps and operations, and changes to the campaign.">
 
-New maps and operations, and changes to the campaign.
+New maps and operations, and changes to the campaign. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-ruse-pinnacle-map-pack-v1"><img src="assets/cards/ruse-pinnacle-map-pack-v1.webp" width="260" alt="Pinnacle Map Pack by Prolution &amp; Minibug: The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more."></a></td>
+<td align="center" valign="top"><a href="#mod-operation-overlord-v6"><img src="assets/cards/operation-overlord-v6.webp" width="260" alt="Operation Overlord by Prolution: Prolution&#x27;s Overlord: a longer time limit, extra units and a better scenario."></a></td>
+<td align="center" valign="top"><a href="#mod-operation-fortress-europa-v1"><img src="assets/cards/operation-fortress-europa-v1.webp" width="260" alt="Operation Fortress Europa by Prolution: Switch sides: hold the Atlantic Wall and drive the Allies back into the sea."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-montecassinomp"><img src="assets/cards/montecassinomp.webp" width="260" alt="Monte Cassino Demo MP by SuperCrumpets: The Monte Cassino tutorial, made for multiplayer with 2 or 3 teams."></a></td>
+<td align="center" valign="top"><a href="#mod-campaign-red-zone-fix"><img src="assets/cards/campaign-red-zone-fix.webp" width="260" alt="Campaign Red Zone Fix by DomesticNukes: Takes away the campaign&#x27;s red zones, so your ruses and orders work everywhere."></a></td>
+<td align="center" valign="top"><a href="#mod-static-battleship-all-operations-autofire"><img src="assets/cards/static-battleship-all-operations-autofire.webp" width="260" alt="Static Commandable Battleship - All Operations (AutoFire) by DomesticNukes: A commandable battleship as a fixed coastal gun, in every operation. AutoFire version."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-static-battleship-all-operations-manualfire"><img src="assets/cards/static-battleship-all-operations-manualfire.webp" width="260" alt="Static Commandable Battleship - All Operations (ManualFire) by DomesticNukes: The same coastal battleship, ManualFire version."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -168,9 +216,21 @@ New maps and operations, and changes to the campaign.
 
 <a id="pick-your-army"></a>
 
-<img src="assets/head-pick-your-army.svg" width="100%" alt="Pick your army: 5 mods. Kursk · July 1943">
+<img src="assets/head-pick-your-army.svg" width="100%" alt="Pick your army: 5 mods. Limit what everyone can build, for a different kind of battle.">
 
-Limit what everyone can build, for a different kind of battle.
+Limit what everyone can build, for a different kind of battle. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-tanks-only"><img src="assets/cards/tanks-only.webp" width="260" alt="Tanks Only by DomesticNukes: Every nation builds tanks and nothing else."></a></td>
+<td align="center" valign="top"><a href="#mod-only-air-v1"><img src="assets/cards/only-air-v1.webp" width="260" alt="Only Air by ct_center: Barracks and vehicle, gun and prototype factories are off the build menu: the air war only."></a></td>
+<td align="center" valign="top"><a href="#mod-no-air-or-aa-v1"><img src="assets/cards/no-air-or-aa-v1.webp" width="260" alt="No Air or AA by andi3714: No aircraft and no anti-aircraft units for anyone."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-no-arty-v1"><img src="assets/cards/no-arty-v1.webp" width="260" alt="No Arty by andi3714: No artillery for anyone."></a></td>
+<td align="center" valign="top"><a href="#mod-no-bunkers"><img src="assets/cards/no-bunkers.webp" width="260" alt="No Bunkers by DomesticNukes: No new bunkers, nests or pillboxes. The ones already on a map stay."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -184,9 +244,30 @@ Limit what everyone can build, for a different kind of battle.
 
 <a id="combat"></a>
 
-<img src="assets/head-combat.svg" width="100%" alt="Combat and movement: 10 mods. Blitzkrieg · May 1940">
+<img src="assets/head-combat.svg" width="100%" alt="Combat and movement: 10 mods. How units fight, hold, move and line up.">
 
-How units fight, hold, move and line up.
+How units fight, hold, move and line up. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-formations"><img src="assets/cards/formations.webp" width="260" alt="Formations by sneadtristen6, Claude: Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle."></a></td>
+<td align="center" valign="top"><a href="#mod-formation-tweaks-v1"><img src="assets/cards/formation-tweaks-v1.webp" width="260" alt="Formation Tweaks by SuperCrumpets: Bigger formations with more room between units; tanks keep closer together."></a></td>
+<td align="center" valign="top"><a href="#mod-fnat-all-the-time-v1"><img src="assets/cards/fnat-all-the-time-v1.webp" width="260" alt="FNAT All The Time by DomesticNukes: Every unit ignores damage and never falls back, in operations too."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-infinite-fanaticism"><img src="assets/cards/infinite-fanaticism.webp" width="260" alt="Infinite Fanaticism by DomesticNukes: Units can&#x27;t be pinned down: they fight until they&#x27;re destroyed."></a></td>
+<td align="center" valign="top"><a href="#mod-no-regeneration"><img src="assets/cards/no-regeneration.webp" width="260" alt="No Regeneration by DomesticNukes: No healing out of combat: damage stays."></a></td>
+<td align="center" valign="top"><a href="#mod-suppressing-fire-v1"><img src="assets/cards/suppressing-fire-v1.webp" width="260" alt="Suppressing Fire by SuperCrumpets: Rifles and machine guns hit an area."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-here-ill-hold-your-hand"><img src="assets/cards/here-ill-hold-your-hand.webp" width="260" alt="Here I&#x27;ll Hold Your Hand by DomesticNukes: No unit opens fire on its own: everything waits for your attack order."></a></td>
+<td align="center" valign="top"><a href="#mod-indirect-fire-for-everyone"><img src="assets/cards/indirect-fire-for-everyone.webp" width="260" alt="Indirect Fire For Everyone by DomesticNukes: Gives every unit and building the flag the game&#x27;s artillery carries (thought to be indirect fire)."></a></td>
+<td align="center" valign="top"><a href="#mod-double-speed-range"><img src="assets/cards/double-speed-range.webp" width="260" alt="Double Speed &amp; Range by DomesticNukes: Units move twice as fast, and shoot and see twice as far."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-half-speed-range"><img src="assets/cards/half-speed-range.webp" width="260" alt="Half Speed &amp; Range by DomesticNukes: Units move at half speed, and shoot and see half as far."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -205,9 +286,20 @@ How units fight, hold, move and line up.
 
 <a id="terrain"></a>
 
-<img src="assets/head-terrain.svg" width="100%" alt="Forests, cover and sight: 4 mods. The Hürtgen Forest · 1944">
+<img src="assets/head-terrain.svg" width="100%" alt="Forests, cover and sight: 4 mods. Where units can go, where they can hide, and what they can see.">
 
-Where units can go, where they can hide, and what they can see.
+Where units can go, where they can hide, and what they can see. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-argonne-forrest-mod"><img src="assets/cards/argonne-forrest-mod.webp" width="260" alt="Argonne Forrest Mod by DomesticNukes: Forests work like towns on all 31 maps: no driving in, no shooting through."></a></td>
+<td align="center" valign="top"><a href="#mod-passable-forests"><img src="assets/cards/passable-forests.webp" width="260" alt="Passable Forests by DomesticNukes: Tanks, tank destroyers, AA vehicles and self-propelled guns can drive into forests."></a></td>
+<td align="center" valign="top"><a href="#mod-complete-concealment-coverage-v1"><img src="assets/cards/complete-concealment-coverage-v1.webp" width="260" alt="Complete Concealment Coverage by LittleGroove: Small units can hide anywhere on the map, not only in forests."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-all-around-awareness"><img src="assets/cards/all-around-awareness.webp" width="260" alt="All-Around Awareness by DomesticNukes: Every ground unit sees all the way round: no more sneaking up on a blind side."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -220,9 +312,25 @@ Where units can go, where they can hide, and what they can see.
 
 <a id="air-war"></a>
 
-<img src="assets/head-air-war.svg" width="100%" alt="Air war: 7 mods. The Battle of Britain · 1940">
+<img src="assets/head-air-war.svg" width="100%" alt="Air war: 7 mods. Fighters, bombers and airfields.">
 
-Fighters, bombers and airfields.
+Fighters, bombers and airfields. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-air-nerf-v1"><img src="assets/cards/air-nerf-v1.webp" width="260" alt="Air Nerf by SuperCrumpets: Fighters&#x27; strafing does less harm (every fighter but the Shinden)."></a></td>
+<td align="center" valign="top"><a href="#mod-fixed-fighter-bomber-dodging-v1"><img src="assets/cards/fixed-fighter-bomber-dodging-v1.webp" width="260" alt="Fixed Fighter Bomber Dodging by SuperCrumpets: Fighter-bombers&#x27; bombs fall four times faster."></a></td>
+<td align="center" valign="top"><a href="#mod-bigger-bomb-loads"><img src="assets/cards/bigger-bomb-loads.webp" width="260" alt="Bigger Bomb Loads by DomesticNukes: Bombers drop twice the bombs per pass, spread wider."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-airfield-capacity"><img src="assets/cards/airfield-capacity.webp" width="260" alt="Airfield Capacity by DomesticNukes: Airfields hold 128 planes instead of 8."></a></td>
+<td align="center" valign="top"><a href="#mod-faster-multi-takeoff"><img src="assets/cards/faster-multi-takeoff.webp" width="260" alt="Faster Multi-Aircraft Takeoff by DomesticNukes: Airfields hold 24 planes, and they take off and land with no wait."></a></td>
+<td align="center" valign="top"><a href="#mod-high-altitude-planes"><img src="assets/cards/high-altitude-planes.webp" width="260" alt="High Altitude Planes by DomesticNukes: Every plane flies four times higher."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-low-altitude-planes"><img src="assets/cards/low-altitude-planes.webp" width="260" alt="Low Altitude Planes by DomesticNukes: Every plane flies at a quarter of its height."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -238,9 +346,20 @@ Fighters, bombers and airfields.
 
 <a id="buildings"></a>
 
-<img src="assets/head-buildings.svg" width="100%" alt="Buildings and defences: 4 mods. The Atlantic Wall · 1942-44">
+<img src="assets/head-buildings.svg" width="100%" alt="Buildings and defences: 4 mods. Tougher buildings and bunkers, and factories that fight back or go anywhere.">
 
-Tougher buildings and bunkers, and factories that fight back or go anywhere.
+Tougher buildings and bunkers, and factories that fight back or go anywhere. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-2-0x-building-hp-v1"><img src="assets/cards/2-0x-building-hp-v1.webp" width="260" alt="2.0x Building HP by Football1995, and RossGosling: Every building has twice the hit points."></a></td>
+<td align="center" valign="top"><a href="#mod-8-0x-bunker-hp-v1"><img src="assets/cards/8-0x-bunker-hp-v1.webp" width="260" alt="8.0x Bunker HP by Football1995, and RossGosling: Bunkers have eight times the hit points."></a></td>
+<td align="center" valign="top"><a href="#mod-armed-factories"><img src="assets/cards/armed-factories.webp" width="260" alt="Armed Factories by DomesticNukes: Every production building fires back with a light rifle turret."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-free-placement-factories"><img src="assets/cards/free-placement-factories.webp" width="260" alt="Free Placement Factories by DomesticNukes: Place production buildings anywhere, like bunkers, with no truck delivery."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -253,9 +372,27 @@ Tougher buildings and bunkers, and factories that fight back or go anywhere.
 
 <a id="economy"></a>
 
-<img src="assets/head-economy.svg" width="100%" alt="Money, prices and research: 9 mods. Lend-Lease · 1941">
+<img src="assets/head-economy.svg" width="100%" alt="Money, prices and research: 9 mods. Income, admin buildings, unit prices and research.">
 
-Income, admin buildings, unit prices and research.
+Income, admin buildings, unit prices and research. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-hq-economy-mod-v1"><img src="assets/cards/hq-economy-mod-v1.webp" width="260" alt="HQ Economy Mod by LittleGroove: Changes how much your HQ, admin buildings and supply depots pay you."></a></td>
+<td align="center" valign="top"><a href="#mod-0-5x-admin-cost-income-v1"><img src="assets/cards/0-5x-admin-cost-income-v1.webp" width="260" alt="0.5x Admin Cost/Income by Football1995, and RossGosling: Admin buildings cost half and earn half, your HQ too."></a></td>
+<td align="center" valign="top"><a href="#mod-admins-1939-v1"><img src="assets/cards/admins-1939-v1.webp" width="260" alt="Admins 1939 by andi3714: Build admin buildings in every era."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-admins-1942-v1"><img src="assets/cards/admins-1942-v1.webp" width="260" alt="Admins 1942 by andi3714: Build admin buildings in every era but 1939."></a></td>
+<td align="center" valign="top"><a href="#mod-admins-removed-v1"><img src="assets/cards/admins-removed-v1.webp" width="260" alt="Admins Removed by andi3714: No admin buildings in any era or mode."></a></td>
+<td align="center" valign="top"><a href="#mod-10-0x-artillery-price-v1"><img src="assets/cards/10-0x-artillery-price-v1.webp" width="260" alt="10.0x Artillery Price by Football1995, and RossGosling: Artillery costs ten times as much."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-10-0x-assault-gun-price-v1"><img src="assets/cards/10-0x-assault-gun-price-v1.webp" width="260" alt="10.0x Assault Gun Price by Football1995, and RossGosling: Assault guns cost ten times as much."></a></td>
+<td align="center" valign="top"><a href="#mod-10-0x-rocket-launcher-price-v1"><img src="assets/cards/10-0x-rocket-launcher-price-v1.webp" width="260" alt="10.0x Rocket Launcher Price by Football1995, and RossGosling: Rocket launchers cost ten times as much."></a></td>
+<td align="center" valign="top"><a href="#mod-separate-research-units-v1"><img src="assets/cards/separate-research-units-v1.webp" width="260" alt="Separate Research Units by Football1995, and RossGosling: Every upgrade gets its own menu entry, so the older versions can still be bought."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -273,9 +410,16 @@ Income, admin buildings, unit prices and research.
 
 <a id="ai"></a>
 
-<img src="assets/head-ai.svg" width="100%" alt="The computer player: 2 mods. Colossus · Bletchley Park, 1944">
+<img src="assets/head-ai.svg" width="100%" alt="The computer player: 2 mods. Change how the computer plays.">
 
-Change how the computer plays.
+Change how the computer plays. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-super-aggressive-ai"><img src="assets/cards/super-aggressive-ai.webp" width="260" alt="Super Aggressive AI by DomesticNukes: The computer attacks from the very start and holds nothing back, in every mode."></a></td>
+<td align="center" valign="top"><a href="#mod-new-ai-doctrines"><img src="assets/cards/new-ai-doctrines.webp" width="260" alt="New AI Doctrines by DomesticNukes: The Howitzer and Turtle doctrines become infantry only and tanks only, and the rest build infantry again."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -286,9 +430,15 @@ Change how the computer plays.
 
 <a id="fun"></a>
 
-<img src="assets/head-fun.svg" width="100%" alt="Looks and fun: 1 mod. USO Camp Shows · 1941">
+<img src="assets/head-fun.svg" width="100%" alt="Looks and fun: 1 mod. New texts for the game&#x27;s units and buildings, for fun.">
 
-New texts for the game's units and buildings, for fun.
+New texts for the game's units and buildings, for fun. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-meme-descriptions"><img src="assets/cards/meme-descriptions.webp" width="260" alt="Meme Descriptions by DomesticNukes: Every unit and building gets a sarcastic nickname and a rewritten write-up."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
@@ -298,9 +448,32 @@ New texts for the game's units and buildings, for fun.
 
 <a id="offline-test-tools"></a><a id="cheats"></a>
 
-<img src="assets/head-offline-test-tools.svg" width="100%" alt="Offline test tools: 12 mods. Operation Fortitude · 1944">
+<img src="assets/head-offline-test-tools.svg" width="100%" alt="Offline test tools: 12 mods. Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build.">
 
-Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build.
+Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build. Click a picture to read what that mod does and download it.
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="#mod-one-hp-units"><img src="assets/cards/one-hp-units.webp" width="260" alt="1 HP Units by DomesticNukes: One hit destroys anything."></a></td>
+<td align="center" valign="top"><a href="#mod-example-cheat-economy-v1"><img src="assets/cards/example-cheat-economy-v1.webp" width="260" alt="Cheat Mod by ct_center: $1 units and a huge economy: 9,999 to start, fast income."></a></td>
+<td align="center" valign="top"><a href="#mod-cheat-mod-v2"><img src="assets/cards/cheat-mod-v2.webp" width="260" alt="Cheat Mod 2.0 by DomesticNukes: Every unit and building costs $1 and builds at once."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-infinite-supply-depot-v1"><img src="assets/cards/infinite-supply-depot-v1.webp" width="260" alt="Infinite Supply Depot by Football1995, and RossGosling: Supply depots that never run dry."></a></td>
+<td align="center" valign="top"><a href="#mod-kill-ruse-v1"><img src="assets/cards/kill-ruse-v1.webp" width="260" alt="KILL RUSE by Prolution: A ruse that destroys every enemy unit and building in a sector. Try it as hide and seek."></a></td>
+<td align="center" valign="top"><a href="#mod-no-fog-of-war"><img src="assets/cards/no-fog-of-war.webp" width="260" alt="No Fog of War by DomesticNukes: See the whole map."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-nuclear-artillery-endgame"><img src="assets/cards/nuclear-artillery-endgame.webp" width="260" alt="Nuclear Artillery Endgame by DomesticNukes: Every nation&#x27;s atomic cannon in the build menu, at $10,000."></a></td>
+<td align="center" valign="top"><a href="#mod-open-world-all-maps-free-placement"><img src="assets/cards/open-world-all-maps-free-placement.webp" width="260" alt="Open World: All Maps + Free Placement (OFFLINE TEST) by DomesticNukes: Place buildings anywhere, and every map opened up edge to edge. Offline test only."></a></td>
+<td align="center" valign="top"><a href="#mod-operations-solo-test"><img src="assets/cards/operations-solo-test.webp" width="260" alt="Operations Solo Test by DomesticNukes: Two co-op operations set to one player. Experimental."></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="#mod-peashooter-snipers"><img src="assets/cards/peashooter-snipers.webp" width="260" alt="Peashooter Snipers by DomesticNukes: Every weapon reaches across the map, and every hit does 2 damage."></a></td>
+<td align="center" valign="top"><a href="#mod-super-rate-of-fire"><img src="assets/cards/super-rate-of-fire.webp" width="260" alt="Super Rate Of Fire by DomesticNukes: Every weapon fires as fast as the game allows, with five times the shots per burst."></a></td>
+<td align="center" valign="top"><a href="#mod-super-speed-everything"><img src="assets/cards/super-speed-everything.webp" width="260" alt="Super Speed Everything by DomesticNukes: Every unit, truck and plane moves at a huge, flat speed."></a></td>
+</tr>
+</table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|

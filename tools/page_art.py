@@ -238,40 +238,40 @@ def banner(n_mods: int, n_sections: int, plan_body: str) -> str:
 
 
 def tile(s: dict, n: int, seed: int) -> str:
-    """A section's card in "Find a mod": plain chart, its event, its title, how many mods (no drawing)."""
+    """A section's card in "Find a mod": plain chart, how many mods, its title, what is in it (no drawing)."""
     w, h = 380, 150
     defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
+    count = mods_count(n).upper()
     body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>",
-            words(GILL, s["event"].upper(), fit(GILL, s["event"].upper(), 12, w - 36, 1.2), 18, 30, GOLD,
-                  spacing=1.2, edge=3)]
+            words(GILL, count, fit(GILL, count, 12, w - 36, 1.2), 18, 30, GOLD, spacing=1.2, edge=3)]
     size, lines = fit_lines(STENCIL, s["title"].upper(), 26, 17, w - 36, 2)
     y = h - 40 - (len(lines) - 1) * (size + 3)
     for line in lines:
         body.append(words(STENCIL, line, size, 18, y, CREAM, spacing=.5, edge=4))
         y += size + 3
-    line = f"{mods_count(n)}  ·  {s['tile']}"
+    line = s["tile"]
     body.append(words(GILL_C, line, fit(GILL_C, line, 16, w - 36), 18, h - 16, CREAM_D, edge=2.5))
     body.append(border(w, h))
     return svg(w, h, defs, "".join(body), f"{s['title']}: {mods_count(n)}")
 
 
 def strip(s: dict, n: int, seed: int) -> str:
-    """The head of a section: plain chart, its event, its title, and a line of history (no drawing)."""
+    """The head of a section: plain chart, what is in it, its title, and its lead line (no drawing)."""
     w, h = 1000, 160
     defs = chart_defs(seed, w, h) + f'<clipPath id="card"><rect width="{w}" height="{h}" rx="10"/></clipPath>'
     body = [f'<g clip-path="url(#card)">', sea(w, h), finish(w, h), "</g>",
-            words(GILL, s["event"].upper(), 14, 30, 38, GOLD, spacing=2, edge=3)]
+            words(GILL, s["tile"].upper(), fit(GILL, s["tile"].upper(), 14, 760, 2), 30, 38, GOLD, spacing=2, edge=3)]
     title = s["title"].upper()
     ts = fit(STENCIL, title, 40, 900, 1)
     tw = STENCIL.width(title, ts, 1)
     body.append('<g mask="url(#worn)">' + words(STENCIL, title, ts, 28, 86, CREAM, spacing=1, edge=5) + "</g>")
     body.append(f'<path d="M30,100 C150,96 330,104 {min(900, tw) + 26:.0f},98" stroke="{RED}" stroke-width="4" '
                 f'fill="none" stroke-linecap="round"/>')
-    for k, line in enumerate(wrap(TYPE, s["fact"], 13.5, 900, 2)):
+    for k, line in enumerate(wrap(TYPE, s["lead"], 13.5, 900, 2)):
         body.append(words(TYPE, line, 13.5, 30, 128 + k * 18, CREAM_D, edge=2))
     body.append(words(GILL, mods_count(n).upper(), 15, w - 30, 38, CREAM, "end", 2, edge=3))
     body.append(border(w, h))
-    return svg(w, h, defs, "".join(body), f"{s['title']}: {mods_count(n)}. {s['event']}. {s['fact']}")
+    return svg(w, h, defs, "".join(body), f"{s['title']}: {mods_count(n)}. {s['lead']}")
 
 
 def pick_card(m: dict, reason: str, hook: str, size_text: str, seed: int) -> str:

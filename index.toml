@@ -3,15 +3,15 @@ format = 1
 [[mod]]
 id = "r-u-s-e-reforged"
 name = "R.U.S.E. Reforged"
-version = "1.1.0"
+version = "1.2.0"
 author = "Valeria Cinderclaws"
-description = "Valeria Cinderclaws' rebalance: changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Adds seven new units, among them an M18 Hellcat; 19 units are bought from the start instead of researched; atomic units are no longer offered in Nuclear mode. Add Pinnacle Map Pack beside it for its maps."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.1.0.rdepot"
-size = 462995
-sha256 = "d1b8d9066ea14a9d0dd82938061f3f147838ec3ef70f34253d92848913c3fdc2"
+description = "Valeria Cinderclaws' rebalance: changes unit prices, which building makes some units, units' strength, speed and weapons, and the starting economy. Adds seven new units, among them an M18 Hellcat; many units are bought from the start instead of researched; atomic units are no longer offered in Nuclear mode. 1.2.0 fixes unintended research and changes Italy's units. Add Pinnacle Map Pack beside it for its maps."
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/r-u-s-e-reforged-1.2.0.rdepot"
+size = 463583
+sha256 = "492919921355afeafb6decdfdf4fca6c58001d893b34a414d6648901eb5c9c5f"
 game_build = "24670294"
-fingerprint = "ZAD5-0AAP"
-made_with = "RUSE Studio 1.0.2.5"
+fingerprint = "CSQJ-1HA6"
+made_with = "RUSE Studio 1.0.2.6"
 tags = ["gameplay"]
 
 [[mod]]

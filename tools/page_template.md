@@ -53,14 +53,16 @@ For release 1.0 of the apps every package was remade in the new `.rdepot` form a
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. R.U.S.E. Field Manual 1.1.4
 passed the list's check and the Launcher's package check, was built here with no errors, and was tried in the game here
 with no crash.
-Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.1.0 was built with no errors
+Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.2.0 was built with no errors
 here, alone and beside Pinnacle Map Pack, but not yet played (1.0.2 was played in skirmish here against the computer).
+
+The picture cards are drawings made for this list to show what each mod does; they are not screenshots from the game.
 
 </details>
 
 ## Try these first
 
-Not sure where to start? Try one of these. Click a card to download it.
+Not sure where to start? Try one of these. Click a card to read what the mod does; its Download button is right there.
 
 {{PICKS}}
 

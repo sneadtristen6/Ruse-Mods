@@ -34,7 +34,7 @@ def problems(mods: list[dict], layout: dict) -> list[str]:
     for k in sorted({k for k in places if places.count(k) > 1}):
         out.append(f"the place name `{k}` is used by two sections (a key or an old_keys entry)")
     for s in layout["section"]:
-        for key in ("key", "title", "tile", "lead", "event", "fact"):
+        for key in ("key", "title", "tile", "lead"):
             if key not in s:
                 out.append(f"section {s.get('key', '?')} has no `{key}`")
         for i in s["mods"]:
@@ -76,12 +76,17 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
     assets = {"banner.svg": art.banner(len(mods), len(sections), surigao()), "get.svg": art.get_button(),
               "new.svg": art.new_mark()}
 
-    picks = []
-    for k, (i, reason) in enumerate(layout.get("picks", [])):
+    def card(i: str, width: int, why: str = "") -> str:
+        """A mod's picture card (assets/cards/<id>.webp, drawn for the mod); a click goes to the mod's own entry,
+        where its description and its Download button are."""
         m = by_id[i]
-        assets[f"pick-{i}.svg"] = art.pick_card(m, reason, hooks[i], size_text(m["size"]), 100 + 7 * k)
-        picks.append(f'<td><a href="{m["download"]}"><img src="assets/pick-{i}.svg" width="420" '
-                     f'alt="{escape(m["name"])} by {escape(m["author"])}: {escape(hooks[i])}"></a></td>')
+        if not (ROOT / "assets" / "cards" / f"{i}.webp").is_file():
+            raise ValueError(f"no picture card for {i}: assets/cards/{i}.webp")
+        under = f"<br><sub>{escape(why)}</sub>" if why else ""
+        return (f'<td align="center" valign="top"><a href="#mod-{i}"><img src="assets/cards/{i}.webp" width="{width}" '
+                f'alt="{escape(m["name"])} by {escape(m["author"])}: {escape(hooks[i])}"></a>{under}</td>')
+
+    picks = [card(i, 400, reason) for i, reason in layout.get("picks", [])]
     picks_html = "<table>\n" + "\n".join(
         "<tr>\n" + "\n".join(picks[k:k + 2]) + "\n</tr>" for k in range(0, len(picks), 2)) + "\n</table>"
 
@@ -113,11 +118,14 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
                         f'({m["download"]})<br><sub>{size_text(m["size"])}</sub> |')
         # a section that was renamed keeps its old place names too, so links made to them still land on it
         anchors = "".join(f'<a id="{k}"></a>' for k in [s["key"], *s.get("old_keys", [])])
+        cards = [card(i, 260) for i in s["mods"]]
+        grid = "<table>\n" + "\n".join(
+            "<tr>\n" + "\n".join(cards[k:k + 3]) + "\n</tr>" for k in range(0, len(cards), 3)) + "\n</table>"
         parts.append(
             f'{anchors}\n\n'
             f'<img src="assets/head-{s["key"]}.svg" width="100%" '
-            f'alt="{escape(s["title"])}: {art.mods_count(len(s["mods"]))}. {escape(s["event"])}">\n\n'
-            f'{s["lead"]}\n\n' + "\n".join(rows) +
+            f'alt="{escape(s["title"])}: {art.mods_count(len(s["mods"]))}. {escape(s["lead"])}">\n\n'
+            f'{s["lead"]} Click a picture to read what that mod does and download it.\n\n{grid}\n\n' + "\n".join(rows) +
             '\n\n<p align="right"><sub><a href="#find-a-mod">↑ Back to all sections</a></sub></p>\n')
 
     fill = {"COUNT": str(len(mods)), "SECTIONS_COUNT": str(len(sections)), "PICKS": picks_html, "NAV": nav,

@@ -16,7 +16,7 @@ picks = [
 
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
-  ["r-u-s-e-reforged", "1.1.0: seven new units (an M18 Hellcat among them), 19 units bought without research, no atomic units in Nuclear mode. Add Pinnacle Map Pack beside it for the maps."],
+  ["r-u-s-e-reforged", "1.2.0, in Valeria's words, fixes unintended research and changes Italy: research cost and time are set on the Tiger, Cromwell, SU-100, Puma and others; Italy's light tanks take new places in the build list, the Autoblinda 40 costs less and the 47/32 gun reaches further. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on."],
   ["formations", "Pick a shape for your move orders with the number keys."],
 ]
@@ -26,8 +26,6 @@ key = "new-units"
 title = "New units and big overhauls"
 tile = "Tanks, ships, whole-game rebalances"
 lead = "New tanks and ships, and mods that rebalance the whole game. A good place to start."
-event = "Arsenal of Democracy · 1940"
-fact = "29 December 1940: Roosevelt calls America \"the great arsenal of democracy\"."
 mods = ["r-u-s-e-reforged", "r-u-s-e-field-manual-v1", "navy-mod", "balance-overhaul-mod-v1",
         "balanced-realism-mod-v1", "realistic-ground-war-v1", "rscbm2-v1", "rcrbm-2-v1"]
 
@@ -36,8 +34,6 @@ key = "game-modes"
 title = "Game modes and challenges"
 tile = "Zombies, endless waves, 1 vs 15"
 lead = "New ways to play: survive zombies, endless waves, or a whole crowd of computer players."
-event = "The Siege of Bastogne · December 1944"
-fact = "Surrounded at Bastogne, the 101st Airborne held out until Patton's tanks broke through on 26 December."
 mods = ["zombie-mode-v3", "endless-defence-v1", "1-vs-7-ai-v1", "1-vs-15-ai-v1", "sand-box-v1", "steel-ruse-game-v1"]
 
 [[section]]
@@ -45,8 +41,6 @@ key = "operations"
 title = "Operations, campaigns and maps"
 tile = "New maps, operations, campaign fixes"
 lead = "New maps and operations, and changes to the campaign."
-event = "D-Day · 6 June 1944"
-fact = "6 June 1944: more than 150,000 Allied troops landed on the beaches of Normandy."
 mods = ["ruse-pinnacle-map-pack-v1", "operation-overlord-v6", "operation-fortress-europa-v1", "montecassinomp",
         "campaign-red-zone-fix", "static-battleship-all-operations-autofire", "static-battleship-all-operations-manualfire"]
 
@@ -55,8 +49,6 @@ key = "pick-your-army"
 title = "Pick your army"
 tile = "Tanks only, air only, no artillery"
 lead = "Limit what everyone can build, for a different kind of battle."
-event = "Kursk · July 1943"
-fact = "July 1943: at Kursk, thousands of tanks met in one of the largest tank battles in history."
 mods = ["tanks-only", "only-air-v1", "no-air-or-aa-v1", "no-arty-v1", "no-bunkers"]
 
 [[section]]
@@ -64,8 +56,6 @@ key = "combat"
 title = "Combat and movement"
 tile = "Morale, range, speed, formations"
 lead = "How units fight, hold, move and line up."
-event = "Blitzkrieg · May 1940"
-fact = "May 1940: German panzers crossed the Ardennes and reached the Channel in ten days."
 mods = ["formations", "formation-tweaks-v1", "fnat-all-the-time-v1", "infinite-fanaticism", "no-regeneration",
         "suppressing-fire-v1", "here-ill-hold-your-hand", "indirect-fire-for-everyone", "double-speed-range",
         "half-speed-range"]
@@ -75,8 +65,6 @@ key = "terrain"
 title = "Forests, cover and sight"
 tile = "Forests, hiding, vision"
 lead = "Where units can go, where they can hide, and what they can see."
-event = "The Hürtgen Forest · 1944"
-fact = "September 1944 to February 1945: the long, costly fight through the Hürtgen Forest."
 mods = ["argonne-forrest-mod", "passable-forests", "complete-concealment-coverage-v1", "all-around-awareness"]
 
 [[section]]
@@ -84,8 +72,6 @@ key = "air-war"
 title = "Air war"
 tile = "Fighters, bombers, airfields"
 lead = "Fighters, bombers and airfields."
-event = "The Battle of Britain · 1940"
-fact = "Summer 1940: the Royal Air Force held the skies over Britain."
 mods = ["air-nerf-v1", "fixed-fighter-bomber-dodging-v1", "bigger-bomb-loads", "airfield-capacity",
         "faster-multi-takeoff", "high-altitude-planes", "low-altitude-planes"]
 
@@ -94,8 +80,6 @@ key = "buildings"
 title = "Buildings and defences"
 tile = "Tougher bunkers, armed factories"
 lead = "Tougher buildings and bunkers, and factories that fight back or go anywhere."
-event = "The Atlantic Wall · 1942-44"
-fact = "1942 to 1944: Germany fortified the coast from Norway to the Spanish border."
 mods = ["2-0x-building-hp-v1", "8-0x-bunker-hp-v1", "armed-factories", "free-placement-factories"]
 
 [[section]]
@@ -103,8 +87,6 @@ key = "economy"
 title = "Money, prices and research"
 tile = "Income, admin buildings, prices"
 lead = "Income, admin buildings, unit prices and research."
-event = "Lend-Lease · 1941"
-fact = "March 1941: Lend-Lease began sending American weapons and supplies to the Allies."
 mods = ["hq-economy-mod-v1", "0-5x-admin-cost-income-v1", "admins-1939-v1", "admins-1942-v1", "admins-removed-v1",
         "10-0x-artillery-price-v1", "10-0x-assault-gun-price-v1", "10-0x-rocket-launcher-price-v1",
         "separate-research-units-v1"]
@@ -114,8 +96,6 @@ key = "ai"
 title = "The computer player"
 tile = "Tougher, different AI"
 lead = "Change how the computer plays."
-event = "Colossus · Bletchley Park, 1944"
-fact = "1944: Colossus, one of the first electronic computers, helped break German codes at Bletchley Park."
 mods = ["super-aggressive-ai", "new-ai-doctrines"]
 
 [[section]]
@@ -123,8 +103,6 @@ key = "fun"
 title = "Looks and fun"
 tile = "Meme names for every unit"
 lead = "New texts for the game's units and buildings, for fun."
-event = "USO Camp Shows · 1941"
-fact = "1941: the USO began bringing shows and music to the troops."
 mods = ["meme-descriptions"]
 
 [[section]]
@@ -133,8 +111,6 @@ old_keys = ["cheats"]  # the section's place name before 2026-12-17: links to ..
 title = "Offline test tools"
 tile = "Offline fun and testing"
 lead = "Never installed unless you pick them. In multiplayer and co-op, a game built with them plays only with players who have the same build."
-event = "Operation Fortitude · 1944"
-fact = "1944: a fake army of inflatable tanks fooled Germany about where D-Day would land."
 mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-supply-depot-v1", "kill-ruse-v1",
         "no-fog-of-war", "nuclear-artillery-endgame", "open-world-all-maps-free-placement", "operations-solo-test",
         "peashooter-snipers", "super-rate-of-fire", "super-speed-everything"]
@@ -143,12 +119,12 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 [hooks]
 "r-u-s-e-field-manual-v1" = "23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."
 "navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
-"balance-overhaul-mod-v1" = "Tipsy3000's rebalance of the whole game, over a month in the making."
-"r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list."
-"balanced-realism-mod-v1" = "Prices and build times from the real units' costs, balanced so the smaller nations can still win."
-"realistic-ground-war-v1" = "Nearly every ground unit, building and defence re-statted from real-world figures."
-"rscbm2-v1" = "Balance changes across ruses, the economy, recon, health and more."
-"rcrbm-2-v1" = "CHANDAWG2007's realistic balance mod. In his words: \"Find out for yourself.\""
+"balance-overhaul-mod-v1" = "Tipsy3000's whole-game rebalance: new prices and build times for most units, and changed speed, toughness, weapons and research times, plus the computer player's profiles (414 changed game objects)."
+"r-u-s-e-reforged" = "Valeria Cinderclaws' rebalance: new prices, some units built in other buildings, changed strength, speed and weapons, $300 to start and bigger supply convoys, and seven new units (an M18 Hellcat among them). 1.2.0 fixes unintended research and changes Italy's units. Made and submitted by Valeria Cinderclaws; it is not the work of sneadtristen6, who keeps this list."
+"balanced-realism-mod-v1" = "Prices and build times from the real units' costs, balanced so the smaller nations can still win. Also reworks turning and road speeds and toughness, and changes the in-game camera heights."
+"realistic-ground-war-v1" = "Nearly every ground unit, building and defence re-statted from real-world figures: prices, speed on and off road, toughness, and weapons' damage and range."
+"rscbm2-v1" = "Balance changes, mostly to unit prices (over 100 units), plus speeds, sight ranges, build times, toughness, three ruses and 40 buildings."
+"rcrbm-2-v1" = "CHANDAWG2007's realistic balance mod: new prices, speeds, weapon ranges, damage and reload times across the game's units. In his words: \"Find out for yourself.\""
 "zombie-mode-v3" = "Rebuilt from scratch: six kinds of zombies, stronger than before. Play as or against Germany."
 "endless-defence-v1" = "Endless waves of harder and harder random enemies. Reach 100,000 points or die trying."
 "1-vs-7-ai-v1" = "You against seven computer players at once."
