@@ -19,6 +19,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/sneadtristen6/Ruse-Mods"
+LAUNCHER_PAGE = "#how-to-install"  # the page's own install steps, which hold the Launcher's download
+
+
+
+def needs(m):
+    """What a player needs to play the mod: every mod on the list plays in RUSE Launcher (the mod manager); an entry
+    with min_launcher names that version (the Launcher refuses it before)"""
+    low = m.get("min_launcher")
+    return f"Plays in [RUSE Launcher]({LAUNCHER_PAGE})" + (f" {low} or newer" if low else "")
 
 
 def load(root: Path = ROOT) -> tuple[list[dict], dict]:
@@ -116,7 +125,7 @@ def page(mods: list[dict], layout: dict, template: str) -> tuple[str, dict[str, 
             # each mod has a place of its own on the page, so a link can point at one mod: ...Ruse-Mods#mod-<its id>
             rows.append(f'| <a id="mod-{i}"></a>**{m["name"]}**{mark}<br><sub>by {m["author"]} · {m["version"]}</sub> | {hooks[i]} | '
                         f'[<img src="assets/get.svg" height="30" alt="Download {escape(m["name"])}">]'
-                        f'({m["download"]})<br><sub>{size_text(m["size"])}</sub> |')
+                        f'({m["download"]})<br><sub>{size_text(m["size"])}</sub><br><sub>{needs(m)}</sub> |')
         # a section that was renamed keeps its old place names too, so links made to them still land on it
         anchors = "".join(f'<a id="{k}"></a>' for k in [s["key"], *s.get("old_keys", [])])
         cards = [card(i, 260) for i in s["mods"]]
