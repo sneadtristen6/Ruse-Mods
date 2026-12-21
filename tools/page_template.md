@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><b>Get RUSE Launcher 1.0.2.5</b></a>
+  <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe"><b>Get RUSE Launcher 1.0.2.6</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>To make mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><b>Get RUSE Studio 1.0.2.6</b></a>
+  <b>To make mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.7/RUSE-Studio-Setup-1.0.2.7.exe"><b>Get RUSE Studio 1.0.2.7</b></a>
   <br><sub>Windows · needs R.U.S.E. on Steam · both free</sub>
 </p>
 
@@ -33,7 +33,7 @@
 
 You can [try RUSE Launcher in your browser](https://rusemods.com/launcher-demo) to see how the mod manager works before downloading it.
 
-1. Get **[RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)** and open it.
+1. Get **[RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe)** and open it.
 2. Every mod on this list is a row in the Launcher's **All mods**, on the right. Tick the mods you want, then press
    **Add these to a mod set** above the list. A mod not on your PC yet downloads first, and the Launcher checks that
    it is the mod and the version this list names.

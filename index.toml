@@ -762,13 +762,14 @@ tags = ["gameplay"]
 [[mod]]
 id = "ruse-pinnacle-map-pack-v1"
 name = "Pinnacle Map Pack"
-version = "1.0.0"
+version = "1.0.1"
 author = "Prolution & Minibug"
 description = "This version is a complete overhaul of the RUSE Campaign Map Pack and contains the following maps: Colditz Castle, North Africa, The Battle of Monte Cassino, Italy, France (A New D-Day Map), A Bridge Too Far, Romeo & The Red Devils (Market Garden/Holland Campaign Map), The Siege of Bastogne (Up to 8 Players), Best Foes (A New Handshake Over the Elbe Map), West Meets East (A New Handshake Over the..."
-download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/ruse-pinnacle-map-pack-v1-1.0.0.rdepot"
-size = 225555
-sha256 = "c44c8844d1a114d759afce7185e9f16ab50580e579c87ccc2c91b3cc68bf49a5"
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/ruse-pinnacle-map-pack-v1-1.0.1.rdepot"
+size = 227084
+sha256 = "517536b4338f0769a751c7367be31bb90a4cdbecf41a22e394859864d62002d6"
 game_build = "24670294"
+min_launcher = "1.0.2.6"
 tags = ["operations"]
 known_issues = ["campaign-chapters-stop"]
 

@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><b>Get RUSE Launcher 1.0.2.5</b></a>
+  <b>To play mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe"><b>Get RUSE Launcher 1.0.2.6</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>To make mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><b>Get RUSE Studio 1.0.2.6</b></a>
+  <b>To make mods:</b> <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.7/RUSE-Studio-Setup-1.0.2.7.exe"><b>Get RUSE Studio 1.0.2.7</b></a>
   <br><sub>Windows · needs R.U.S.E. on Steam · both free</sub>
 </p>
 
@@ -33,7 +33,7 @@
 
 You can [try RUSE Launcher in your browser](https://rusemods.com/launcher-demo) to see how the mod manager works before downloading it.
 
-1. Get **[RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)** and open it.
+1. Get **[RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe)** and open it.
 2. Every mod on this list is a row in the Launcher's **All mods**, on the right. Tick the mods you want, then press
    **Add these to a mod set** above the list. A mod not on your PC yet downloads first, and the Launcher checks that
    it is the mod and the version this list names.
@@ -206,7 +206,7 @@ New maps and operations, and changes to the campaign. Click a picture to read wh
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
-| <a id="mod-ruse-pinnacle-map-pack-v1"></a>**Pinnacle Map Pack**<br><sub>by Prolution & Minibug · 1.0.0</sub> | The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more. | [<img src="assets/get.svg" height="30" alt="Download Pinnacle Map Pack">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/ruse-pinnacle-map-pack-v1-1.0.0.rdepot)<br><sub>220 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
+| <a id="mod-ruse-pinnacle-map-pack-v1"></a>**Pinnacle Map Pack**<br><sub>by Prolution & Minibug · 1.0.1</sub> | The campaign maps overhauled: Colditz Castle, Monte Cassino, a new D-Day, Bastogne for up to 8 players and more. | [<img src="assets/get.svg" height="30" alt="Download Pinnacle Map Pack">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/ruse-pinnacle-map-pack-v1-1.0.1.rdepot)<br><sub>222 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install) 1.0.2.6 or newer</sub> |
 | <a id="mod-operation-overlord-v6"></a>**Operation Overlord**<br><sub>by Prolution · 6.0.1</sub> | Prolution's Overlord: a longer time limit, extra units and a better scenario. | [<img src="assets/get.svg" height="30" alt="Download Operation Overlord">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/operation-overlord-v6-6.0.1.rdepot)<br><sub>79 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
 | <a id="mod-operation-fortress-europa-v1"></a>**Operation Fortress Europa**<br><sub>by Prolution · 1.0.1</sub> | Switch sides: hold the Atlantic Wall and drive the Allies back into the sea. | [<img src="assets/get.svg" height="30" alt="Download Operation Fortress Europa">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/operation-fortress-europa-v1-1.0.1.rdepot)<br><sub>75 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
 | <a id="mod-montecassinomp"></a>**Monte Cassino Demo MP**<br><sub>by SuperCrumpets · 1.0.0</sub> | The Monte Cassino tutorial, made for multiplayer with 2 or 3 teams. | [<img src="assets/get.svg" height="30" alt="Download Monte Cassino Demo MP">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/montecassinomp-1.0.0.rdepot)<br><sub>19 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
