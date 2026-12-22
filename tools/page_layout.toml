@@ -16,6 +16,7 @@ picks = [
 
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
+  ["foreign-volunteers", "A new ruse card beside the game's own. Play it, and three foreign ground units spawn at your HQ. Right now they only come there; we're working on adding them as a paradrop. Battles only."],
   ["r-u-s-e-reforged", "1.2.0, in Valeria's words, fixes unintended research and changes Italy: research cost and time are set on the Tiger, Cromwell, SU-100, Puma and others; Italy's light tanks take new places in the build list, the Autoblinda 40 costs less and the 47/32 gun reaches further. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on."],
   ["formations", "Pick a shape for your move orders with the number keys."],
@@ -56,7 +57,7 @@ key = "combat"
 title = "Combat and movement"
 tile = "Morale, range, speed, formations"
 lead = "How units fight, hold, move and line up."
-mods = ["formations", "formation-tweaks-v1", "fnat-all-the-time-v1", "infinite-fanaticism", "no-regeneration",
+mods = ["foreign-volunteers", "formations", "formation-tweaks-v1", "fnat-all-the-time-v1", "infinite-fanaticism", "no-regeneration",
         "suppressing-fire-v1", "here-ill-hold-your-hand", "indirect-fire-for-everyone", "double-speed-range",
         "half-speed-range"]
 
@@ -117,6 +118,7 @@ mods = ["one-hp-units", "example-cheat-economy-v1", "cheat-mod-v2", "infinite-su
 
 # One short line per mod, for players: what it does, from its own description.
 [hooks]
+"foreign-volunteers" = "A new ruse card: three foreign ground units spawn at your HQ. A paradrop is in the works."
 "r-u-s-e-field-manual-v1" = "23 new units (a KV-2 with its own model), real reload times and armour, every tracked vehicle at its real speed."
 "navy-mod" = "A destroyer, a heavy cruiser and a battleship for every nation in skirmish, with their own historical names. They drive on land."
 "balance-overhaul-mod-v1" = "Tipsy3000's whole-game rebalance: new prices and build times for most units, and changed speed, toughness, weapons and research times, plus the computer player's profiles (414 changed game objects)."

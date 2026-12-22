@@ -4,7 +4,7 @@
 <h1 align="center">R.U.S.E. Community Mods for RUSE Launcher, the Free Mod Manager</h1>
 
 <p align="center">
-  <a href="https://rusemods.com/mods"><b>Browse all 75 mods on RuseMods.com</b></a> &nbsp;·&nbsp;
+  <a href="https://rusemods.com/mods"><b>Browse all 76 mods on RuseMods.com</b></a> &nbsp;·&nbsp;
   <a href="https://rusemods.com/install-and-play">Installation guide</a> &nbsp;·&nbsp;
   <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project">R.U.S.E. 2.0 Project on GitHub</a>
 </p>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 75 mods for RUSE Launcher">
+  <img src="assets/banner.svg" width="100%" alt="R.U.S.E. 2.0 community mods: 76 mods for RUSE Launcher">
 </p>
 
 <p align="center">
@@ -53,7 +53,8 @@ For release 1.0 of the apps every package was remade in the new `.rdepot` form a
 Before that, in their old form, the original 74 were checked for builds with no errors on Steam build 24670294. R.U.S.E. Field Manual 1.1.4
 passed the list's check and the Launcher's package check, was built here with no errors, and was tried in the game here
 with no crash.
-Formations was built with no errors and played in skirmish here. R.U.S.E. Reforged 1.2.0 was built with no errors
+Formations was built with no errors and played in skirmish here. Foreign Volunteers was built with no errors and
+played in a Battle here. R.U.S.E. Reforged 1.2.0 was built with no errors
 here, alone and beside Pinnacle Map Pack, but not yet played (1.0.2 was played in skirmish here against the computer).
 
 The picture cards are drawings made for this list to show what each mod does; they are not screenshots from the game.
@@ -81,7 +82,7 @@ Not sure where to start? Try one of these. Click a card to read what the mod doe
 
 ## Find a mod
 
-**75 mods in 12 sections.** Click a section to jump to it.
+**76 mods in 12 sections.** Click a section to jump to it.
 
 <table>
 <tr>
@@ -91,7 +92,7 @@ Not sure where to start? Try one of these. Click a card to read what the mod doe
 </tr>
 <tr>
 <td><a href="#pick-your-army"><img src="assets/tile-pick-your-army.svg" width="290" alt="Pick your army: 5 mods"></a></td>
-<td><a href="#combat"><img src="assets/tile-combat.svg" width="290" alt="Combat and movement: 10 mods"></a></td>
+<td><a href="#combat"><img src="assets/tile-combat.svg" width="290" alt="Combat and movement: 11 mods"></a></td>
 <td><a href="#terrain"><img src="assets/tile-terrain.svg" width="290" alt="Forests, cover and sight: 4 mods"></a></td>
 </tr>
 <tr>
@@ -110,6 +111,7 @@ Not sure where to start? Try one of these. Click a card to read what the mod doe
 
 | | Mod | What's new | |
 |:-:|:--|:--|:--|
+| <img src="assets/new.svg" height="24" alt="New"> | [**Foreign Volunteers 1.0.0**](#mod-foreign-volunteers)<br><sub>by DomesticNukes and his Claude, sneadtristen6</sub> | A new ruse card beside the game's own. Play it, and three foreign ground units spawn at your HQ. Right now they only come there; we're working on adding them as a paradrop. Battles only. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Reforged 1.2.0**](#mod-r-u-s-e-reforged)<br><sub>by Valeria Cinderclaws</sub> | 1.2.0, in Valeria's words, fixes unintended research and changes Italy: research cost and time are set on the Tiger, Cromwell, SU-100, Puma and others; Italy's light tanks take new places in the build list, the Autoblinda 40 costs less and the 47/32 gun reaches further. Add Pinnacle Map Pack beside it for the maps. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**R.U.S.E. Field Manual 1.1.4**](#mod-r-u-s-e-field-manual-v1)<br><sub>by nickgit</sub> | 1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
 | <img src="assets/new.svg" height="24" alt="New"> | [**Formations 0.3.0**](#mod-formations)<br><sub>by sneadtristen6, Claude</sub> | Pick a shape for your move orders with the number keys. | [Release notes](https://github.com/sneadtristen6/Ruse-Mods/releases/tag/v1.0.0) |
@@ -244,33 +246,35 @@ Limit what everyone can build, for a different kind of battle. Click a picture t
 
 <a id="combat"></a>
 
-<img src="assets/head-combat.svg" width="100%" alt="Combat and movement: 10 mods. How units fight, hold, move and line up.">
+<img src="assets/head-combat.svg" width="100%" alt="Combat and movement: 11 mods. How units fight, hold, move and line up.">
 
 How units fight, hold, move and line up. Click a picture to read what that mod does and download it.
 
 <table>
 <tr>
+<td align="center" valign="top"><a href="#mod-foreign-volunteers"><img src="assets/cards/foreign-volunteers.webp" width="260" alt="Foreign Volunteers by DomesticNukes and his Claude, sneadtristen6: A new ruse card: three foreign ground units spawn at your HQ. A paradrop is in the works."></a></td>
 <td align="center" valign="top"><a href="#mod-formations"><img src="assets/cards/formations.webp" width="260" alt="Formations by sneadtristen6, Claude: Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle."></a></td>
 <td align="center" valign="top"><a href="#mod-formation-tweaks-v1"><img src="assets/cards/formation-tweaks-v1.webp" width="260" alt="Formation Tweaks by SuperCrumpets: Bigger formations with more room between units; tanks keep closer together."></a></td>
-<td align="center" valign="top"><a href="#mod-fnat-all-the-time-v1"><img src="assets/cards/fnat-all-the-time-v1.webp" width="260" alt="FNAT All The Time by DomesticNukes: Every unit ignores damage and never falls back, in operations too."></a></td>
 </tr>
 <tr>
+<td align="center" valign="top"><a href="#mod-fnat-all-the-time-v1"><img src="assets/cards/fnat-all-the-time-v1.webp" width="260" alt="FNAT All The Time by DomesticNukes: Every unit ignores damage and never falls back, in operations too."></a></td>
 <td align="center" valign="top"><a href="#mod-infinite-fanaticism"><img src="assets/cards/infinite-fanaticism.webp" width="260" alt="Infinite Fanaticism by DomesticNukes: Units can&#x27;t be pinned down: they fight until they&#x27;re destroyed."></a></td>
 <td align="center" valign="top"><a href="#mod-no-regeneration"><img src="assets/cards/no-regeneration.webp" width="260" alt="No Regeneration by DomesticNukes: No healing out of combat: damage stays."></a></td>
-<td align="center" valign="top"><a href="#mod-suppressing-fire-v1"><img src="assets/cards/suppressing-fire-v1.webp" width="260" alt="Suppressing Fire by SuperCrumpets: Rifles and machine guns hit an area."></a></td>
 </tr>
 <tr>
+<td align="center" valign="top"><a href="#mod-suppressing-fire-v1"><img src="assets/cards/suppressing-fire-v1.webp" width="260" alt="Suppressing Fire by SuperCrumpets: Rifles and machine guns hit an area."></a></td>
 <td align="center" valign="top"><a href="#mod-here-ill-hold-your-hand"><img src="assets/cards/here-ill-hold-your-hand.webp" width="260" alt="Here I&#x27;ll Hold Your Hand by DomesticNukes: No unit opens fire on its own: everything waits for your attack order."></a></td>
 <td align="center" valign="top"><a href="#mod-indirect-fire-for-everyone"><img src="assets/cards/indirect-fire-for-everyone.webp" width="260" alt="Indirect Fire For Everyone by DomesticNukes: Gives every unit and building the flag the game&#x27;s artillery carries (thought to be indirect fire)."></a></td>
-<td align="center" valign="top"><a href="#mod-double-speed-range"><img src="assets/cards/double-speed-range.webp" width="260" alt="Double Speed &amp; Range by DomesticNukes: Units move twice as fast, and shoot and see twice as far."></a></td>
 </tr>
 <tr>
+<td align="center" valign="top"><a href="#mod-double-speed-range"><img src="assets/cards/double-speed-range.webp" width="260" alt="Double Speed &amp; Range by DomesticNukes: Units move twice as fast, and shoot and see twice as far."></a></td>
 <td align="center" valign="top"><a href="#mod-half-speed-range"><img src="assets/cards/half-speed-range.webp" width="260" alt="Half Speed &amp; Range by DomesticNukes: Units move at half speed, and shoot and see half as far."></a></td>
 </tr>
 </table>
 
 | Mod | What it does | Get it |
 |:--|:--|:-:|
+| <a id="mod-foreign-volunteers"></a>**Foreign Volunteers** <img src="assets/new.svg" height="20" alt="New"><br><sub>by DomesticNukes and his Claude, sneadtristen6 · 1.0.0</sub> | A new ruse card: three foreign ground units spawn at your HQ. A paradrop is in the works. | [<img src="assets/get.svg" height="30" alt="Download Foreign Volunteers">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/foreign-volunteers-1.0.0.rdepot)<br><sub>37 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install) 1.0.2.5 or newer</sub> |
 | <a id="mod-formations"></a>**Formations** <img src="assets/new.svg" height="20" alt="New"><br><sub>by sneadtristen6, Claude · 0.3.0</sub> | Number keys pick a shape for your move orders: a V, a square, a line, a column or a circle. | [<img src="assets/get.svg" height="30" alt="Download Formations">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/formations-0.3.0.rdepot)<br><sub>12 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
 | <a id="mod-formation-tweaks-v1"></a>**Formation Tweaks**<br><sub>by SuperCrumpets · 1.0.1</sub> | Bigger formations with more room between units; tanks keep closer together. | [<img src="assets/get.svg" height="30" alt="Download Formation Tweaks">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/formation-tweaks-v1-1.0.1.rdepot)<br><sub>1 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
 | <a id="mod-fnat-all-the-time-v1"></a>**FNAT All The Time**<br><sub>by DomesticNukes · 1.0.1</sub> | Every unit ignores damage and never falls back, in operations too. | [<img src="assets/get.svg" height="30" alt="Download FNAT All The Time">](https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/fnat-all-the-time-v1-1.0.1.rdepot)<br><sub>4 KB</sub><br><sub>Plays in [RUSE Launcher](#how-to-install)</sub> |
@@ -497,7 +501,7 @@ Never installed unless you pick them. In multiplayer and co-op, a game built wit
 
 I put the mods from this list up on [Nexus Mods](https://www.nexusmods.com/games/ruse), so they're easier to find.
 
-I didn't make these mods, except Formations. I run the R.U.S.E. 2.0 Project and I only posted them. Each one is its
+I didn't make these mods, except Formations and part of Foreign Volunteers. I run the R.U.S.E. 2.0 Project and I only posted them. Each one is its
 maker's own independent work, and every page says who made it.
 
 Is one of them yours, and would you rather have it on Nexus yourself? DM me on Nexus, I'm

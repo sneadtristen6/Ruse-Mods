@@ -1,6 +1,19 @@
 format = 1
 
 [[mod]]
+id = "foreign-volunteers"
+name = "Foreign Volunteers"
+version = "1.0.0"
+author = "DomesticNukes and his Claude, sneadtristen6"
+description = "Adds a new ruse card; the game's own cards all stay. Play it, and three foreign ground units join you: infantry most often, heavy armour rarely. Right now they only spawn at your HQ nearest the enemy, wherever you play the card. We're working on adding them as a paradrop. Battles only; computer players don't use it. Changes one of the game's scripts, the one that starts a Battle. Tested in Battles; in multiplayer every player needs it (not tried online yet)."
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/foreign-volunteers-1.0.0.rdepot"
+size = 37636
+sha256 = "827972eee6006756510c9a775f02515546581ea6fbefbd439059d63a93f14f71"
+game_build = "24670294"
+min_launcher = "1.0.2.5"
+tags = ["gameplay"]
+
+[[mod]]
 id = "r-u-s-e-reforged"
 name = "R.U.S.E. Reforged"
 version = "1.2.0"
