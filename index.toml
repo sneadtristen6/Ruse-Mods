@@ -1,6 +1,21 @@
 format = 1
 
 [[mod]]
+id = "intelligence-war"
+name = "Intelligence War"
+version = "1.0.0"
+author = "R.U.S.E. 2.0 Project and DomesticNukes"
+description = "Two new buildings and three new ruses for every nation. INTELLIGENCE brings your ruse cards sooner; COUNTER-INTELLIGENCE slows the enemy's and unlocks a ruse that closes a sector to theirs. Also false markers and a decoy administrative building. BATTLES only; everybody in a match needs it, and RUSE Launcher 1.1.0.0. Changes the script that starts a Battle. Not tried between two players yet: COUNTER-INTELLIGENCE and the closed sector. It started as a mod suggestion: DomesticNukes made the buildings, sneadtristen6 the code behind it. Got an idea for a mod like this? Join us on Discord: discord.gg/h54t5baNsC"
+download = "https://github.com/sneadtristen6/Ruse-Mods/releases/download/v1.0.0/intelligence-war-1.0.0.rdepot"
+size = 38762
+sha256 = "1def4fb03b7c242ae275691f9bfe80bb99636a1d79f5e7e7253d67c24475088a"
+game_build = "24670294"
+fingerprint = "0EMV-T8HP"
+made_with = "RUSE Studio 1.1.0.0"
+min_launcher = "1.1.0.0"
+tags = ["gameplay"]
+
+[[mod]]
 id = "foreign-volunteers"
 name = "Foreign Volunteers"
 version = "1.0.0"
