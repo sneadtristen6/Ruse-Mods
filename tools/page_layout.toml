@@ -17,7 +17,7 @@ picks = [
 # What's new: (id, the line). Newest first. These mods get a NEW mark in their section too.
 new = [
   ["intelligence-war", "Two new buildings and three new ruses for every nation: your ruse cards sooner, the enemy's later, a sector closed to them, false markers and a decoy administrative building. Needs RUSE Launcher 1.1.0.0."],
-  ["foreign-volunteers", "A new ruse card beside the game's own. Play it, and three foreign ground units spawn at your HQ. Right now they only come there; we're working on adding them as a paradrop. Battles only."],
+  ["foreign-volunteers", "A new ruse card beside the game's own. Play it, and three foreign ground units spawn at your HQ. Right now they only come there; we're working on adding them as a paradrop. Battles only. 1.0.1: a set with an old copy of KILL RUSE beside this mod no longer leaves a card without its picture."],
   ["r-u-s-e-reforged", "1.2.0, in Valeria's words, fixes unintended research and changes Italy: research cost and time are set on the Tiger, Cromwell, SU-100, Puma and others; Italy's light tanks take new places in the build list, the Autoblinda 40 costs less and the 47/32 gun reaches further. Add Pinnacle Map Pack beside it for the maps."],
   ["r-u-s-e-field-manual-v1", "1.1.4: each new tank model now has tracks of its own, the change made for a crash seen with the mod on."],
   ["formations", "Pick a shape for your move orders with the number keys."],
